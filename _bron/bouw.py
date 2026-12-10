@@ -616,7 +616,7 @@ def bouw_shows():
     mee = vind(s, 'meedansen')
     inhoud = paginakop(['Shows'], 'Op het <span class="lijnkop">podium</span>',
                        'Elk schooljaar sluiten we bij Dansschool Fresh feestelijk af met een spectaculaire theatershow in het Munttheater in Weert.',
-                       beeld='show-jungle', woord='Shows') + '''
+                       beeld='shows-kop', woord='Shows') + '''
 <section class="vlak donker korrel"><div class="binnen">
   <div class="sectiekop"><div><span class="label">Show informatie</span><h2 class="kop kop-m">Agenda en terugblik</h2></div></div>
   <ul class="showlijst">%s</ul>
