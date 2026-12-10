@@ -742,13 +742,15 @@ def bouw_boekons():
     intro = w[1]['r'] if len(w) > 1 else []
     punten = [r for r in intro if len(r) < 60 and r not in ('Kinderfeestjes', 'Schoolworkshops', 'Huwelijksdans', 'Vrijgezellenfeest')]
     blokken = ''
-    data = [('Kinderfeestjes', 'kinderfeestjes', 'show-break', 'hilde'), ('Schoolworkshops', 'school', 'show-highschool', 'hilde'),
-            ('Huwelijksdans', 'huwelijk', 'show-duo', 'sophie'), ('Vrijgezellenfeest', 'vrijgezel', 'afro', 'sophie')]
+    # Dezelfde foto's als op de huidige workshoppagina (achtergronden van de vier blokken daar).
+    data = [('Kinderfeestjes', 'kinderfeestjes', 'ws-kinderfeestjes', 'hilde'), ('Schoolworkshops', 'school', 'ws-school', 'hilde'),
+            ('Huwelijksdans', 'huwelijk', 'ws-huwelijk', 'sophie'), ('Vrijgezellenfeest', 'vrijgezel', 'ws-vrijgezel', 'sophie')]
+    plek = {}
     for i, (naam, anker, beeld, wie) in enumerate(data):
         sec = vind(w, '^' + naam)
         tekst = [r for r in sec['r'] if len(r) > 70]
         punt = [r for r in sec['r'] if len(r) <= 70 and not r.lower().startswith(('meer info', 'denk aan'))]
-        fig = '<figure class="kader %s toon" style="aspect-ratio:4/3"><img src="img/%s.webp" alt="" loading="lazy"></figure>' % ('kantel-l' if i % 2 else 'kantel-r is-zwart', beeld)
+        fig = '<figure class="kader %s toon" style="aspect-ratio:4/3"><img src="img/%s.webp" alt="" loading="lazy"%s></figure>' % ('kantel-l' if i % 2 else 'kantel-r is-zwart', beeld, ' style="object-position:%s"' % plek[beeld] if beeld in plek else '')
         blok = '''<div class="blok toon v1"><span class="label">Workshop</span><h2 class="kop kop-m">%s</h2><div class="tekst">%s</div>%s
 <div class="knoppen"><a class="knop" href="mailto:%s@dansschoolfresh.com">Meer info of boeken? <span class="pijl">→</span></a></div></div>''' % (
             e(naam), alineas(tekst), lijst(punt) if punt else '', wie)
