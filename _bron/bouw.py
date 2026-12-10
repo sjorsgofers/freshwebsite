@@ -356,7 +356,6 @@ def bouw_home():
   <div class="binnen"><div class="hero-tekst">
     <span class="label">Dansschool Fresh</span>
     <h1 class="kop kop-xl"><span class="regel">Dé dansschool</span><span class="regel">van <span class="blauw">Weert</span></span><span class="regel lijnkop">en omgeving</span></h1>
-    <div class="knoppen"><a class="knop" href="rooster.html">Gratis proefles <span class="pijl">→</span></a><a class="knop is-lijn" href="lessen.html">Lesaanbod</a></div>
   </div></div>
   <button class="hero-pauze" aria-pressed="false" hidden>Pauzeer video</button>
 </section>
