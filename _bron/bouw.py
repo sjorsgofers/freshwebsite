@@ -209,15 +209,8 @@ def kop_html(actief):
 </div>
 
 <nav class="onderbalk" aria-label="Snel naar">
-  <a href="lessen.html"%s>%s Lessen</a>
-  <a href="rooster.html"%s>%s Rooster</a>
-  <a class="proef" href="proefles.html">%s Proefles</a>
-  <a href="tarieven.html"%s>%s Tarieven</a>
   <button data-open="menu">%s Menu</button>
-</nav>''' % (items, ICOON['zoek'], ICOON['menu'], mm_stijlen,
-             ' class="is-actief"' if actief == 'lessen.html' else '', ICOON['lessen'],
-             ' class="is-actief"' if actief == 'rooster.html' else '', ICOON['rooster'], ICOON['proef'],
-             ' class="is-actief"' if actief == 'tarieven.html' else '', ICOON['euro'], ICOON['menu'])
+</nav>''' % (items, ICOON['zoek'], ICOON['menu'], mm_stijlen, ICOON['menu'])
 
 
 ZOEK_HTML = '''<div class="zoek" role="dialog" aria-label="Zoeken"><button class="kruis is-licht zoek-sluit" data-sluit="zoek" aria-label="Zoeken sluiten"></button><div class="binnen">

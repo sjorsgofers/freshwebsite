@@ -536,7 +536,7 @@ li.is-open > .uitklap{opacity:1;visibility:visible;transform:none;transition-del
   .uitklap{display:none}
 }
 @media (max-width:767px){
-  body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+  body{padding-bottom:0}
   .kopbalk .knop{display:none}
   .kop-xl{font-size:clamp(38px,12.4vw,88px)}
   .hero{padding-bottom:64px}
@@ -595,11 +595,9 @@ li.is-open > .uitklap{opacity:1;visibility:visible;transform:none;transition-del
   .zoekres a{grid-template-columns:minmax(0,1fr);gap:2px}
   .zoekres span{grid-column:1}
 
-  .onderbalk{position:fixed;left:0;right:0;bottom:0;z-index:880;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:end;background:rgba(10,10,11,.97);color:#fff;padding:0 4px env(safe-area-inset-bottom);border-top:1px solid #2a2a2e}
-  .onderbalk a,.onderbalk button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 2px 11px;font-family:var(--kop);font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:#c9c9cd}
+  .onderbalk{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:880;display:block}
+  .onderbalk button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 14px 9px;font-family:var(--kop);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:#0a0a0b;box-shadow:4px 4px 0 var(--b)}
   .onderbalk svg{width:22px;height:22px}
-  .onderbalk .is-actief{color:var(--bl)}
-  .onderbalk .proef{position:relative;color:#fff;background:var(--b);margin:0 2px 10px;padding:10px 2px 9px;box-shadow:3px 3px 0 #fff;transform:translateY(-10px)}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
