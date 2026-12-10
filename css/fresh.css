@@ -556,6 +556,8 @@ li.is-open > .uitklap{opacity:1;visibility:visible;transform:none;transition-del
   .stijlrij.is-veeg{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--rand) * -1);padding:0 var(--rand) 14px;scrollbar-width:none}
   .stijlrij.is-veeg::-webkit-scrollbar{display:none}
   .stijlrij.is-veeg .stijl{flex:0 0 62%;scroll-snap-align:center}
+  .stijlrij.is-veeg{overflow-y:hidden;overscroll-behavior-x:contain}
+  .js .stijlrij.is-veeg .toon{opacity:1;transform:none;transition:none}
   .stijlrij{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .stijl .plaat{transform:none}
   .teamstrook{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 4px}
