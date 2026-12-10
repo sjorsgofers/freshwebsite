@@ -389,7 +389,7 @@ def bouw_home():
 
 <section class="vlak papier" id="team"><div class="binnen">
   <div class="sectiekop"><div><span class="label">Het team</span><h2 class="kop kop-l">Maak kennis met onze docenten</h2></div>
-    <div><p>Met veel trots presenteren wij hier ons docententeam. Stuk voor stuk toppers, ieder op zijn eigen manier!</p></div></div>
+    </div>
   <div class="teamstrook">%s</div>
 </div></section>
 
