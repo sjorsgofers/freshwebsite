@@ -147,7 +147,7 @@ VERHUISD = ['Dansschool Fresh is verhuisd', 'Kom langs op Houtstraat 17 in Weert
 
 FOCUS = {'commercial': '19% 50%'}
 # YouTube per stijl (Hiphop, Commercial, Afro, Modern en Streetdance door Sjors aangeleverd op 10-12-2026; de rest van de huidige site).
-VIDEO = {'minimoves': 'brGyjhj78Gk', 'kidsdance': 'p-Di5-itCdI', 'breakdance': 'sG63k5apgVY', 'hiphop': '-95FFUYRoG0',
+VIDEO = {'minimoves': 'brGyjhj78Gk', 'kidsdance': 'p-Di5-itCdI', 'breakdance': 'sG63k5apgVY', 'hiphop': 'CCLx_UjuZc0',
          'commercial': 'cDGRN4JwPz0', 'afro': 'roLPlb0Bq_k', 'modern': 'iH-25CHwC04', 'streetdance': '_gsVSG_66q4'}
 
 
