@@ -348,16 +348,14 @@ def bouw_home():
     chips = ''.join('<a class="chip" href="lessen.html?leeftijd=%s">%s<small>%s</small></a>' % (l[0], e(l[1]), e(l[4])) for l in LEEFTIJDEN)
     inhoud = '''
 <section class="hero heeft-video">
-  <div class="hero-media"><img src="video/hero-poster.webp" alt="" fetchpriority="high">
-    <video muted loop playsinline preload="none" poster="video/hero-poster.webp" data-webm="video/hero.webm" data-mp4="video/hero.mp4" aria-hidden="true" tabindex="-1"></video></div>
+  <div class="hero-media"><img src="video/hero-laad.webp" alt="" fetchpriority="high">
+    <video muted loop playsinline preload="none" poster="video/hero-laad.webp" data-webm="video/hero.webm" data-mp4="video/hero.mp4" aria-hidden="true" tabindex="-1"></video></div>
   <div class="binnen"><div class="hero-tekst">
     <span class="label">Dansschool Fresh</span>
     <h1 class="kop kop-xl"><span class="regel">Dé dansschool</span><span class="regel">van <span class="blauw">Weert</span></span><span class="regel lijnkop">en omgeving</span></h1>
   </div></div>
   <button class="hero-pauze" aria-pressed="false" hidden>Pauzeer video</button>
 </section>
-
-<div class="melding"><div class="binnen"><span>Dansschool Fresh is verhuisd: kom langs op Houtstraat 17 in Weert!</span><a href="https://maps.app.goo.gl/K6tDf6ENced4HaoF8" rel="noopener">Route bekijken →</a></div></div>
 
 <section class="vlak"><div class="binnen twee">
   <div class="blok toon"><span class="label">Fresh Family</span><h2 class="kop kop-m">%s</h2><div class="tekst">%s</div>
