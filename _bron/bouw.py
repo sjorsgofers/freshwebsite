@@ -703,7 +703,7 @@ def bouw_over():
 
 <section class="vlak is-krap papier" id="team"><div class="binnen">
   <div class="sectiekop"><div><span class="label is-zwart">Het team</span><h2 class="kop kop-m">Maak kennis met onze docenten</h2></div>
-    <p>Met veel trots presenteren wij hier ons docententeam. Stuk voor stuk toppers, ieder op zijn eigen manier!</p></div>
+    </div>
   <div class="docenten">%s</div>
 </div></section>
 
