@@ -268,7 +268,6 @@ def pagina(bestand, titel, inhoud, actief='', omschrijving='', extra_kop='', zoe
 %s
 </main>
 %s
-<a class="concept" href="voorstel.html"><b>Ontwerpvoorstel</b> · niet live</a>
 <script src="js/zoekindex.js"></script>
 <script src="js/fresh.js"></script>
 </body>
