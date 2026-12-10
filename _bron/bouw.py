@@ -135,9 +135,14 @@ TAPE = ['Join the Fresh Family', 'Gratis proefles', 'Weert & Stramproy', 'Van pe
 ZOEK = []  # wordt gevuld tijdens het bouwen
 
 
-def tape(zwart=False, woorden=TAPE):
+def tape(zwart=False, woorden=TAPE, link=''):
     rij = ''.join('<span>%s</span>' % e(w) for w in woorden * 3)
+    if link:
+        return '<a class="tape" href="%s" rel="noopener" aria-label="%s"><div class="tape-baan" aria-hidden="true">%s%s</div></a>' % (link, e(' '.join(woorden)), rij, rij)
     return '<div class="tape%s" aria-hidden="true"><div class="tape-baan">%s%s</div></div>' % (' is-zwart' if zwart else '', rij, rij)
+
+
+VERHUISD = ['Dansschool Fresh is verhuisd', 'Kom langs op Houtstraat 17 in Weert', 'Route bekijken →']
 
 
 FOCUS = {'commercial': '19% 50%'}
@@ -403,7 +408,7 @@ def bouw_home():
   </div>
 </div></section>
 
-%s''' % (e(intro['t'] or 'Dé urban dansschool in Weert en omstreken'), alineas(intro['r'][:2]), tape(),
+%s''' % (e(intro['t'] or 'Dé urban dansschool in Weert en omstreken'), alineas(intro['r'][:2]), tape(woorden=VERHUISD, link='https://maps.app.goo.gl/K6tDf6ENced4HaoF8'),
          ''.join(stijltegel(s, True) for s in STIJLEN) + SHOWTEAMS_KAAL, chips, team, e(tekst_proef), lijst(punten, 'vinklijst twee-kol'), tape(True), slot())
     pagina('index.html', 'Dé dansschool van Weert en omgeving', inhoud, '', 'Urban dansschool in Weert en Stramproy. Bekijk het lesaanbod en plan een gratis proefles.',
            zoek=('Home', 'start begin'))

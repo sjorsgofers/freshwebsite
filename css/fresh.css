@@ -84,6 +84,8 @@ input,select,textarea{font:inherit;color:inherit;border-radius:0}
 
 /* Tape-strook met lopende tekst */
 .tape{position:relative;z-index:3;overflow:hidden;background:var(--b);color:#000;transform:rotate(-1.4deg) scale(1.03);box-shadow:0 6px 0 #000;margin:-22px 0}
+a.tape{display:block;text-decoration:none}
+a.tape:hover .tape-baan{animation-play-state:paused}
 .tape.is-zwart{background:#000;color:#fff;box-shadow:0 6px 0 var(--b);transform:rotate(1.2deg) scale(1.03)}
 .tape-baan{display:flex;width:max-content;animation:tape 38s linear infinite}
 .tape span{font-family:var(--kop);font-weight:600;font-size:clamp(18px,2.2vw,28px);letter-spacing:.06em;text-transform:uppercase;padding:10px 0 11px;white-space:nowrap}
