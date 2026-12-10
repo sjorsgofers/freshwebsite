@@ -146,6 +146,9 @@ VERHUISD = ['Dansschool Fresh is verhuisd', 'Kom langs op Houtstraat 17 in Weert
 
 
 FOCUS = {'commercial': '19% 50%'}
+# YouTube per stijl (Hiphop, Commercial, Afro, Modern en Streetdance door Sjors aangeleverd op 10-12-2026; de rest van de huidige site).
+VIDEO = {'minimoves': 'brGyjhj78Gk', 'kidsdance': 'p-Di5-itCdI', 'breakdance': 'sG63k5apgVY', 'hiphop': '-95FFUYRoG0',
+         'commercial': 'cDGRN4JwPz0', 'afro': 'roLPlb0Bq_k', 'modern': 'iH-25CHwC04', 'streetdance': '_gsVSG_66q4'}
 
 
 def stijltegel(s, kaal=False):
@@ -485,6 +488,14 @@ def bouw_stijl(s):
   <div class="sectiekop"><div><span class="label">Van wie krijg je les?</span><h2 class="kop kop-m">%s docenten</h2></div><a class="pijllink" href="over.html#team">Het hele team →</a></div>
   <div class="docenten%s">%s</div>
 </div></section>''' % (e(naam), ' is-vijf' if len(docs) >= 5 else ' is-vier' if len(docs) == 4 else '', ''.join(docentkaart(*d) for d in docs))
+    videodeel = ''
+    if sleutel in VIDEO:
+        videodeel = '''
+<section class="vlak is-krap donker korrel"><div class="binnen">
+  <div class="sectiekop"><div><span class="label">Video</span><h2 class="kop kop-m">%s in beeld</h2></div></div>
+  <button class="yt kader toon" data-yt="%s" aria-label="Speel de video van %s af"><img src="img/yt-%s.webp" alt="" loading="lazy"><span class="yt-speel"><i></i>Speel video</span></button>
+</div></section>
+''' % (e(naam), VIDEO[sleutel], e(naam), sleutel)
     inhoud = paginakop([('Lessen', 'lessen.html'), naam], e(naam), e(onder), beeld=sleutel, feiten=feiten,
                        knoppen='<a class="knop" href="proefles.html?stijl=%s">Plan een proefles <span class="pijl">→</span></a><a class="knop is-lijn" href="#momenten">Lesmomenten</a>' % sleutel,
                        woord=e(naam)) + '''
@@ -496,7 +507,7 @@ def bouw_stijl(s):
     <div class="kaart" style="margin-top:26px"><h3 class="kop kop-s">Kledingadvies les</h3>%s</div>
   </aside>
 </div></section>
-
+%s
 <section class="vlak is-krap papier" id="momenten"><div class="binnen">
   <div class="sectiekop"><div><span class="label is-zwart">Wanneer?</span><h2 class="kop kop-m">%s in het rooster</h2></div>
     <a class="knop" href="rooster.html?stijl=%s">Open het rooster <span class="pijl">→</span></a></div>
@@ -513,7 +524,7 @@ def bouw_stijl(s):
 %s''' % (e(eerste['t'].capitalize()) if eerste['t'].lower() != naam.lower() else 'De les', 'Wat is %s?' % e(naam), alineas(eerste['r']),
          '<h3 class="kop kop-s" style="margin:34px 0 10px">%s</h3><div class="tekst">%s</div>' % (e(benieuwd['t']), alineas(benieuwd['r'])) if benieuwd['r'] else '',
          '<h3 class="kop kop-s" style="margin:30px 0 10px">%s</h3><div class="tekst">%s</div>' % (e(battle['t']), alineas(battle['r'])) if battle['r'] else '',
-         e(naam), lijst(kenm['r']), lijst(kleding['r']), e(naam), sleutel,
+         e(naam), lijst(kenm['r']), lijst(kleding['r']), videodeel, e(naam), sleutel,
          momenten(ls) if ls else '<p>De lesmomenten vind je in het lesrooster.</p>', docdeel,
          alineas(proef['r'][:2]), sleutel, HILDE, showdeel, slot())
     pagina('les-%s.html' % sleutel, naam, inhoud, 'lessen.html', '%s bij Dansschool Fresh: %s.' % (naam, onder),

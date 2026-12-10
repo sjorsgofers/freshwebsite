@@ -260,6 +260,17 @@
     }
   }
 
+  /* ---------- YouTube: pas laden na een klik ---------- */
+  $$('.yt[data-yt]').forEach(function (k) {
+    k.addEventListener('click', function () {
+      if (k.classList.contains('speelt')) return;
+      var f = d.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + k.getAttribute('data-yt') + '?autoplay=1&rel=0&playsinline=1';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = k.getAttribute('aria-label') || 'Video';
+      k.classList.add('speelt'); k.appendChild(f);
+    });
+  });
+
   /* ---------- Veelgestelde vragen: direct naar de vraag uit de zoekresultaten ---------- */
   if (location.hash && location.hash.indexOf('#vraag-') === 0) {
     var v = d.getElementById(location.hash.slice(1));

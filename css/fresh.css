@@ -212,6 +212,13 @@ li.is-open > .uitklap{opacity:1;visibility:visible;transform:none;transition-del
 .hero-tekst{max-width:820px}
 .hero-pauze{position:absolute;right:var(--rand);top:calc(var(--kopbalk) + 18px);z-index:3;font-family:var(--kop);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#fff;padding:7px 12px 8px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55);transition:background-color .2s ease}
 .hero-pauze:hover{background:#000}
+.yt{position:relative;display:block;width:100%;max-width:1040px;margin:0 auto;aspect-ratio:16/9;background:#000;cursor:pointer;padding:0}
+.yt img,.yt iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.yt img{opacity:.86;transition:opacity .3s ease,transform .6s ease}
+.yt:hover img{opacity:1;transform:scale(1.02)}
+.yt-speel{position:absolute;left:0;bottom:0;display:flex;align-items:center;gap:12px;background:var(--b);color:#fff;font-family:var(--kop);font-weight:600;font-size:15px;letter-spacing:.12em;text-transform:uppercase;padding:13px 22px 14px 18px}
+.yt-speel i{width:0;height:0;border-left:13px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent}
+.yt.speelt{cursor:default}.yt.speelt .yt-speel,.yt.speelt img{display:none}
 .hero-woord{position:absolute;left:-1vw;bottom:-5vw;font-size:31vw;line-height:.8;opacity:.07;pointer-events:none;white-space:nowrap;-webkit-text-stroke-width:1px}
 
 /* Mededeling */
