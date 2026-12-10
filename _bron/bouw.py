@@ -277,6 +277,8 @@ def pagina(bestand, titel, inhoud, actief='', omschrijving='', extra_kop='', zoe
 </html>
 ''' % (e(titel), e(omschrijving), extra_kop, kop_html(actief), ZOEK_HTML, inhoud, VOET)
     # De teksten van de huidige site noemen nog de oude prijzen; de tarievenpagina is leidend.
+    # Op verzoek van Sjors (10-12-2026) vervallen bij de kledingvraag over voorstellingen.
+    doc = doc.replace(' Deze kledingvoorschriften gelden voor leerlingen tot 12 jaar.', '')
     # Kids (€26,50) geldt tot 8 jaar; voor stijlen die pas vanaf 8 jaar of ouder beginnen is Bronze (€30,50) het laagste tarief.
     doc = doc.replace('vanaf €25,50', 'vanaf ' + (VANAF[0] or '€26,50')).replace('vanaf €29,50', 'vanaf €30,50')
     open(os.path.join(UIT, bestand), 'w', encoding='utf-8', newline='\n').write(doc)
