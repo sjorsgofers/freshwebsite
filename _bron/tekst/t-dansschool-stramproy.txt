@@ -1,0 +1,50 @@
+{#content} Ga naar de inhoud
+## [h1] LEsrooster Stramproy
+ Op zoek naar danslessen in Stramproy? Bij Dansschool Fresh in Stramproy ben je aan het juiste adres!
+Benieuwd wanneer jouw favoriete les plaatsvindt? Hieronder vind je het actuele lesrooster van locatie Stramproy.
+## [h2] Dansschool Stramproy
+ Bij Dansschool Fresh wordt er dansles gegeven van beginners tot masterclass niveau! Je kunt op alle niveaus de gaafste lessen volgen. 
+Op onze locatie in Stramproy kun je kidsdance, streetdance en breakdance lessen volgen. De docenten hebben ieder een eigen unieke dansstijl waarbij ze focussen op techniek, uitstraling en vooral plezier. 
+ Al meer dan 10 jaar een begrip in Weert en omstreken
+ Voor alle leeftijden en niveaus
+ Showteams, recreatief én topsport
+ {/?page_id=5737} 
+ Gratis proefles
+ {/tarieven/} 
+ Ontdek onze memberships
+## [h2] danslessen weert
+## [h3] Ontdek ons lesaanbod
+## [h3] fresh
+ {/afrodance/} 
+ Afrodance
+ {/breakdance/} 
+ Breakdance
+ {/hiphop/} 
+ Hiphop
+ {/kidsdance-2/} 
+ Kidsdance
+ {/minimoves/} 
+ Minimoves
+ {/modern-3/} 
+ Modern
+ {/ouderengym/} 
+ Ouderengym
+ {/streetdance/} 
+ Streetdance
+## [h2] Dansschool Fresh
+## [h3] locatie stramproy
+ Amentstraat 17B
+6039 RA Stramproy
+ {mailto:sophie@dansschoolfresh.com} sophie@dansschoolfresh.com
+ {tel:0638001782} 06 38 00 17 82
+ {/inschrijven/} 
+ direct inschrijven
+
+IMG:
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Dansvoorstelling-0725-r860de9ucrlwsyocwzsgo8w8vaem5r79sz1kjxi6b4.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Fresh-0063-scaled-r564h4v2xi7m5peo1f0djwic8codwvgfaxl9cseels.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Dansvoorstelling-8567-r561r8y57m7n3llcmls1e3r96t5bbluq6ftx6fjckw.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Fresh-4717-1-scaled-e1746092069549-r55vivuzw92pudhrr4evq7zcmt090i58zxykbq7bsg.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Dansvoorstelling1-07-9605-r561r2d9vrymubuwp0xnenf1141qtq4ltj9itht3sg.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Modern-r561qzjrb9urvhz05hprp64n8yfn6mtet5b2dnxab4.jpg
+data.image

@@ -1,0 +1,44 @@
+{#content} Ga naar de inhoud
+## [h1] workshops bij dansschool fresh
+ Of je nu een kinderfeestje, schoolproject, vrijgezellenfeest of huwelijksdans wilt organiseren, bij Dansschool Fresh boek je workshops die je niet snel vergeet. Van kinderfeestjes tot bruiloften en van CKV-dagen tot vrijgezellenfeesten; wij zorgen voor de moves, jullie voor de good vibes!
+ {#kinderfeestjes} 
+ Kinderfeestjes
+ {#school} 
+ Schoolworkshops
+ {#huwelijk} 
+ Huwelijksdans
+ {#vrijgezel} 
+ Vrijgezellenfeest
+ Flexibel in te plannen, ook in avonden en weekenden
+ Geschikt voor jong én oud
+ Ruimte voor kleine en grote groepen
+ Ook mogelijk op locatie
+ Afgestemd op jouw wensen en thema's
+## [h2] Kinderfeestjes
+ Maak van je verjaardag een feestje op de dansvloer! Kies een dansstijl naar keuze, streetdance, hiphop, breakdance of ga voor een TikTok-party.
+ Duur: ca. 60 minuten
+ Dansje leren + spelletje + cadeau voor de jarige
+ Extra opties: feest volledig op locatie
+ {mailto:hilde@dansschoolfresh.com} 
+ Meer info of boeken?
+## [h2] Schoolworkshops
+ Van BSO tot basisschool en van middelbare school tot HBO: onze workshops zijn een creatieve en sportieve aanvulling op elke schooldag. Denk aan:
+ CKV-dagen, themaweken of projecten
+ Vervanging van een gymles
+ Workshops gekoppeld aan thema's (seizoenen, examens, filmconcepten)
+ {mailto:hilde@dansschoolfresh.com} 
+ Meer info of boeken?
+## [h2] Huwelijksdans
+ De perfecte start van jullie feestavond: een unieke openingsdans op maat, helemaal afgestemd op jullie favoriete muziek. Intiem en romantisch of juist energiek en verrassend – jullie bepalen de stijl, wij helpen met de choreografie en muziek.
+ {mailto:sophie@dansschoolfresh.com} 
+ Meer info of boeken?
+## [h2] Vrijgezellenfeest
+ Tijd om los te gaan! Maak je vrijgezellenfeest onvergetelijk met een dansworkshop. Van salsa en burlesque tot hiphop en breakdance – alles kan. Geef je wensen door en wij zorgen voor een workshop waar iedereen energie van krijgt.
+ {mailto:sophie@dansschoolfresh.com} 
+ Meer info of boeken?
+## [h2] Boek jouw workshop bij fresh!
+ Heb je zin om samen te dansen, te lachen en iets nieuws te leren? Neem contact met ons op en ontdek hoe Dansschool Fresh jouw feest, schooldag of bruiloft nét dat beetje extra geeft.
+ {/contact/} 
+ Contact opnemen
+
+IMG:

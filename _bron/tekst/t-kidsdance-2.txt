@@ -1,0 +1,50 @@
+{#content} Ga naar de inhoud
+## [h1] Kidsdance
+## [h2] Kleuterdans
+ Bij Dansschool Fresh kun je de allerleukste kidslessen volgen! Kleuterdans op een professionele wijze, en vooral boordevol energie. Onze mini-dansers kunnen al vanaf 4 jaar instromen in deze Kidsdance lessen. 
+## [h3] Kenmerken Kidsdance
+ Al vanaf 4 jaar
+ Doorstromen na de Mini Moves
+ Lessen geschikt voor meisjes en jongens
+ Kosten vanaf €25,50 per maand
+## [h3] Ben jij benieuwd naar kidsdance?
+ Bij Dansschool Fresh kunnen ook de allerkleinste dansers terecht. Iedereen mag altijd een gratis proefles komen volgen, ook met een vriendje/vriendinnetje/zusje of broertje. Samen volg je een energie dansles boordevol beweging!
+## [h3] KLEDINGADVIES LES
+ Les volgen op blote voetjes, sokken of binnenschoenen
+ Een joggingbroek, sportlegging of andere losse broek
+ Shirtje/topje naar keuze
+## [h2] Gratis proefles
+ Benieuwd of Kidsdance iets voor jouw zoon of dochter is? Bij Dansschool Fresh kun je altijd een gratis proefles volgen om het zelf te ervaren. Zo ontdek je op een laagdrempelige manier of deze dansstijl bij je past.
+Plan eenvoudig zelf een gratis proefles via de knop hieronder en dans mee met één van onze energieke lessen!
+## [h3] Proefles aanvragen
+ {/lesrooster/?stijl=kidsdance} 
+ Plan een proefles
+## [h3] meer informatie? 
+ Hilde Lambers
+ {tel:0031642880820} 
+ +31 (0)6 42 88 08 20
+ {http://hilde@dansschoolfresh.com} 
+ hilde@dansschoolfresh.com
+## [h3] Munttheater
+## [h2] Jaarlijkse theatershow 
+ Elk schooljaar sluiten we bij Dansschool Fresh feestelijk af met een spectaculaire theatershow in het Munttheater in Weert. Hier schitteren onze beginners, gevorderden én wedstrijdteams op het grote podium!
+Tijdens de lessen werk je stap voor stap toe naar jouw moment op het podium. Meedoen is niet verplicht, maar wel een geweldige ervaring die je niet wilt missen!
+ Wat zijn de afspraken rondom deelname aan de shows? 
+ Deelname aan de voorstellingen is uiteraard niet verplicht, maar het is wel erg leuk om het seizoen met je medeleerlingen af te sluiten. 
+Wil je niet meedansen tijdens de show? Geef dit dan minimaal 3 maanden voor de geplande showdatum aan, zodat de docent rekening kan houden met jouw afwezigheid. 
+ Wat moet ik qua kleding regelen voor een voorstelling? 
+ Voor de voorstelling moet je een eigen basis hebben, we vullen dit zo veel mogelijk aan met kostuums uit onze eigen opslag. De basis bestaat uit: witte én zwarte boxer / witte én zwarte spaghetti top. Deze kledingvoorschriften gelden voor leerlingen tot 12 jaar.
+ Worden er foto's/video's gemaakt tijdens lessen en voorstellingen? 
+ Bij Dansschool Fresh leggen we graag onze voorstellingen vast op foto en video. Deze kunnen worden gedeeld op onze social media kanalen en mogelijk op onze website. Als je je inschrijft bij Dansschool Fresh, geef je automatisch toestemming voor het gebruik van deze beelden. 
+## [h2] Join the FRESH Family
+ Schrijf je in bij Dansschool Fresh en start morgen al met jouw favoriete les!
+ {/inschrijven/} 
+ Ik wil mij inschrijven
+
+IMG:
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Kidsdance-e1746086807199-r55rphs5agmm08l0rzuhxnkrp9jxxx2igje2lih96g.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Fresh-9198-scaled-r56a4nux3igf83alc5jqlt1bmuvnm8sxyx3msh6x88.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Fresh-9277-scaled-r56a4ufsfcpfhd119qe4l9djsjz844j2bto15ex60o.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Fresh-9262-scaled-r56a51yhy0zq28q41tn557h8jmy5tpcx0uvwzmm0mw.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Fresh-9249-scaled-r56a59h7gpa0n4f6tww5p5kxapx3ja6rpw3stuav94.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/05/Fresh-9277-scaled.jpg

@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="nl-NL">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<meta name='robots' content='noindex, follow' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Pagina niet gevonden - Dansschool Fresh</title>
+	<meta property="og:locale" content="nl_NL" />
+	<meta property="og:title" content="Pagina niet gevonden - Dansschool Fresh" />
+	<meta property="og:site_name" content="Dansschool Fresh" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebSite","@id":"https:\/\/dansschoolfresh.com\/#website","url":"https:\/\/dansschoolfresh.com\/","name":"Dansschool Fresh","description":"De nr 1 dansschool in Weert en omstreken","publisher":{"@id":"https:\/\/dansschoolfresh.com\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/dansschoolfresh.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"nl-NL"},{"@type":"Organization","@id":"https:\/\/dansschoolfresh.com\/#organization","name":"Fresh Workshops","url":"https:\/\/dansschoolfresh.com\/","logo":{"@type":"ImageObject","inLanguage":"nl-NL","@id":"https:\/\/dansschoolfresh.com\/#\/schema\/logo\/image\/","url":"https:\/\/dansschoolfresh.com\/wp-content\/uploads\/2021\/06\/7EE207D3.png","contentUrl":"https:\/\/dansschoolfresh.com\/wp-content\/uploads\/2021\/06\/7EE207D3.png","width":388,"height":175,"caption":"Fresh Workshops"},"image":{"@id":"https:\/\/dansschoolfresh.com\/#\/schema\/logo\/image\/"}}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel="alternate" type="application/rss+xml" title="Dansschool Fresh &raquo; feed" href="https://dansschoolfresh.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Dansschool Fresh &raquo; reacties feed" href="https://dansschoolfresh.com/comments/feed/" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='sbi-tokens-local-css' href='https://dansschoolfresh.com/wp-content/plugins/instagram-feed/assets/tokens/sb-tokens-local.css?ver=6.17.2' media='all' />
+<link rel='stylesheet' id='sbi_styles-css' href='https://dansschoolfresh.com/wp-content/plugins/instagram-feed/css/sbi-styles.min.css?ver=6.17.2' media='all' />
+<link rel='stylesheet' id='hfe-widgets-style-css' href='https://dansschoolfresh.com/wp-content/plugins/header-footer-elementor/inc/widgets-css/frontend.css?ver=2.9.9' media='all' />
+<link rel='stylesheet' id='sb-elementor-shared-style-css' href='https://dansschoolfresh.com/wp-content/plugins/custom-facebook-feed/vendor/smashballoon/framework/Packages/Blocks/css/sb-elementor.css?ver=1.0.0' media='all' />
+<link rel='stylesheet' id='cff-css' href='https://dansschoolfresh.com/wp-content/plugins/custom-facebook-feed/assets/css/cff-style.min.css?ver=4.17.0' media='all' />
+<link rel='stylesheet' id='sb-font-awesome-css' href='https://dansschoolfresh.com/wp-content/plugins/custom-facebook-feed/assets/css/font-awesome.min.css?ver=4.7.0' media='all' />
+<link rel='stylesheet' id='jkit-elements-main-css' href='https://dansschoolfresh.com/wp-content/plugins/jeg-elementor-kit/assets/css/elements/main.css?ver=3.3.2' media='all' />
+<link rel='stylesheet' id='jkit-elements-global-css' href='https://dansschoolfresh.com/wp-content/uploads/jeg-elementor-kit/jeg-elementor-kit-global.css?ver=3.3.2' media='all' />
+<link rel='stylesheet' id='jkit-icons-css' href='https://dansschoolfresh.com/wp-content/plugins/jeg-elementor-kit/assets/fonts/jkiticon/jkiticon.css?ver=3.3.2' media='all' />
+<link rel='stylesheet' id='elementor-icons-shared-0-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=5.15.3' media='all' />
+<link rel='stylesheet' id='elementor-icons-fa-solid-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=5.15.3' media='all' />
+<link rel='stylesheet' id='elementor-icons-fa-regular-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/regular.min.css?ver=5.15.3' media='all' />
+<link rel='stylesheet' id='elementor-icons-fa-brands-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.min.css?ver=5.15.3' media='all' />
+<link rel='stylesheet' id='wp-block-library-css' href='https://dansschoolfresh.com/wp-includes/css/dist/block-library/style.min.css?ver=7.2' media='all' />
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-flow > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-constrained > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='preloader-plus-css' href='https://dansschoolfresh.com/wp-content/plugins/preloader-plus/assets/css/preloader-plus.min.css?ver=2.2.1' media='all' />
+<style id="preloader-plus-inline-css">
+.preloader-plus {background-color: #ffffff; }body.complete > *:not(.preloader-plus),.preloader-plus {transition-duration: 1000ms,1000ms,0s; }.preloader-plus * {color: #4285b9; }.preloader-plus.complete {opacity: 0; transform:  scale(1); transition-delay: 0s,0s,1000ms; }.preloader-plus .preloader-site-title {font-weight: bold; font-size: 50px; text-transform: none; }.preloader-plus #preloader-counter {font-weight: bold; font-size: 24px; }.preloader-plus .preloader-plus-custom-content {font-weight: bold; font-size: 24px; text-transform: none; }.preloader-plus-default-icons {width: 50px; height: 50px; }.preloader-plus .preloader-custom-img {animation: preloader-none 1500ms linear infinite; width: 250px; }.preloader-plus .prog-bar {height: 5px; background-color: #4285b9; }.preloader-plus .prog-bar-bg {height: 5px; background-color: #e0e0e0; }.preloader-plus .prog-bar-wrapper {top: 0; padding-top: 0; width: 100%; }
+/*# sourceURL=preloader-plus-inline-css */
+</style>
+<link rel='stylesheet' id='wcs-timetable-css' href='https://dansschoolfresh.com/wp-content/plugins/weekly-class/assets/front/css/timetable.css?ver=2.5.17' media='all' />
+<style id="wcs-timetable-inline-css">
+.wcs-single__action .wcs-btn--action{color:rgba( 255,255,255,1);background-color:#BD322C}
+/*# sourceURL=wcs-timetable-inline-css */
+</style>
+<link rel='stylesheet' id='hfe-style-css' href='https://dansschoolfresh.com/wp-content/plugins/header-footer-elementor/assets/css/header-footer-elementor.css?ver=2.9.9' media='all' />
+<link rel='stylesheet' id='elementor-icons-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.57.0' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='elementor-post-1973-css' href='https://dansschoolfresh.com/wp-content/uploads/elementor/css/post-1973.css?ver=1796861784' media='all' />
+<link rel='stylesheet' id='hello-elementor-css' href='https://dansschoolfresh.com/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.4.5' media='all' />
+<link rel='stylesheet' id='hello-elementor-theme-style-css' href='https://dansschoolfresh.com/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.5' media='all' />
+<link rel='stylesheet' id='hello-elementor-header-footer-css' href='https://dansschoolfresh.com/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.5' media='all' />
+<link rel='stylesheet' id='widget-image-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='e-animation-shrink-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-shrink.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='widget-social-icons-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='e-apple-webkit-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='widget-icon-list-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='widget-heading-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='elementor-post-7255-css' href='https://dansschoolfresh.com/wp-content/uploads/elementor/css/post-7255.css?ver=1796861784' media='all' />
+<link rel='stylesheet' id='elementor-post-7242-css' href='https://dansschoolfresh.com/wp-content/uploads/elementor/css/post-7242.css?ver=1796861784' media='all' />
+<link rel='stylesheet' id='hfe-elementor-icons-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.34.0' media='all' />
+<link rel='stylesheet' id='hfe-icons-list-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=3.24.3' media='all' />
+<link rel='stylesheet' id='hfe-social-icons-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0' media='all' />
+<link rel='stylesheet' id='hfe-social-share-icons-brands-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3' media='all' />
+<link rel='stylesheet' id='hfe-social-share-icons-fontawesome-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3' media='all' />
+<link rel='stylesheet' id='hfe-nav-menu-icons-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3' media='all' />
+<link rel='stylesheet' id='hfe-widget-blockquote-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor-pro/assets/css/widget-blockquote.min.css?ver=3.25.0' media='all' />
+<link rel='stylesheet' id='hfe-mega-menu-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor-pro/assets/css/widget-mega-menu.min.css?ver=3.26.2' media='all' />
+<link rel='stylesheet' id='hfe-nav-menu-widget-css' href='https://dansschoolfresh.com/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=3.26.0' media='all' />
+<link rel='stylesheet' id='eael-general-css' href='https://dansschoolfresh.com/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/css/view/general.min.css?ver=6.8.12' media='all' />
+<link rel='stylesheet' id='elementor-gf-oswald-css' href='https://fonts.googleapis.com/css?family=Oswald:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=auto' media='all' />
+<link rel='stylesheet' id='elementor-gf-heebo-css' href='https://fonts.googleapis.com/css?family=Heebo:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=auto' media='all' />
+<link rel='stylesheet' id='elementor-icons-jkiticon-css' href='https://dansschoolfresh.com/wp-content/plugins/jeg-elementor-kit/assets/fonts/jkiticon/jkiticon.css?ver=3.3.2' media='all' />
+<script id="jquery-core-js" src="https://dansschoolfresh.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://dansschoolfresh.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
+<script id="jquery-js-after">
+!function($){"use strict";$(document).ready(function(){$(this).scrollTop()>100&&$(".hfe-scroll-to-top-wrap").removeClass("hfe-scroll-to-top-hide"),$(window).scroll(function(){$(this).scrollTop()<100?$(".hfe-scroll-to-top-wrap").fadeOut(300):$(".hfe-scroll-to-top-wrap").fadeIn(300)}),$(".hfe-scroll-to-top-wrap").on("click",function(){$("html, body").animate({scrollTop:0},300);return!1})})}(jQuery);
+!function($){'use strict';$(document).ready(function(){var bar=$('.hfe-reading-progress-bar');if(!bar.length)return;$(window).on('scroll',function(){var s=$(window).scrollTop(),d=$(document).height()-$(window).height(),p=d? s/d*100:0;bar.css('width',p+'%')});});}(jQuery);
+//# sourceURL=jquery-js-after
+</script>
+<script id="preloader-plus-js-extra">
+var preloader_plus = {"animation_delay":"500","animation_duration":"1000"};
+//# sourceURL=preloader-plus-js-extra
+</script>
+<script id="preloader-plus-js" src="https://dansschoolfresh.com/wp-content/plugins/preloader-plus//assets/js/preloader-plus.min.js?ver=2.2.1"></script>
+
+<!-- Google tag (gtag.js) snippet toegevoegd door Site Kit -->
+<!-- Google Analytics snippet toegevoegd door Site Kit -->
+<script id="google_gtagjs-js" src="https://www.googletagmanager.com/gtag/js?id=GT-TXZ654DP" async></script>
+<script id="google_gtagjs-js-after">
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["dansschoolfresh.com"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "GT-TXZ654DP");
+ window._googlesitekit = window._googlesitekit || {}; window._googlesitekit.throttledEvents = []; window._googlesitekit.gtagEvent = (name, data) => { var key = JSON.stringify( { name, data } ); if ( !! window._googlesitekit.throttledEvents[ key ] ) { return; } window._googlesitekit.throttledEvents[ key ] = true; setTimeout( () => { delete window._googlesitekit.throttledEvents[ key ]; }, 5 ); gtag( "event", name, { ...data, event_source: "site-kit", ...( data && data.user_data ? {"developer_id.dZjRkOT":true} : {} ) } ); }; 
+//# sourceURL=google_gtagjs-js-after
+</script>
+<link rel="https://api.w.org/" href="https://dansschoolfresh.com/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://dansschoolfresh.com/xmlrpc.php?rsd" />
+
+<meta name="generator" content="Site Kit by Google 1.193.0" /><style type="text/css" media="all" id="wcs_styles"></style><meta name="generator" content="Elementor 4.4.3; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NP2GGH9F');</script>
+<!-- End Google Tag Manager -->
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			
+<!-- Google Tag Manager snippet toegevoegd door Site Kit -->
+<script>
+			( function( w, d, s, l, i ) {
+				w[l] = w[l] || [];
+				w[l].push( {'gtm.start': new Date().getTime(), event: 'gtm.js'} );
+				var f = d.getElementsByTagName( s )[0],
+					j = d.createElement( s ), dl = l != 'dataLayer' ? '&l=' + l : '';
+				j.async = true;
+				j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+				f.parentNode.insertBefore( j, f );
+			} )( window, document, 'script', 'dataLayer', 'GTM-NP2GGH9F' );
+			
+</script>
+
+<!-- Einde Google Tag Manager snippet toegevoegd door Site Kit -->
+<link rel="icon" href="https://dansschoolfresh.com/wp-content/uploads/2021/07/Fresh_Logo_footer2.png" sizes="32x32" />
+<link rel="icon" href="https://dansschoolfresh.com/wp-content/uploads/2021/07/Fresh_Logo_footer2.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://dansschoolfresh.com/wp-content/uploads/2021/07/Fresh_Logo_footer2.png" />
+<meta name="msapplication-TileImage" content="https://dansschoolfresh.com/wp-content/uploads/2021/07/Fresh_Logo_footer2.png" />
+<style id="jeg_dynamic_css" type="text/css" data-type="jeg_custom-css"></style><style id="wp-custom-css">
+
+
+/** Start Block Kit CSS: 142-3-a175df65179b9ef6a5ca9f1b2c0202b9 **/
+
+.envato-block__preview{
+	overflow: visible;
+}
+
+/* Border Radius */
+.envato-kit-139-accordion .elementor-widget-container{
+	border-radius: 10px !important;
+}
+.envato-kit-139-map iframe,
+.envato-kit-139-slider .slick-slide,
+.envato-kit-139-flipbox .elementor-flip-box div{
+		border-radius: 10px !important;
+
+}
+
+
+/** End Block Kit CSS: 142-3-a175df65179b9ef6a5ca9f1b2c0202b9 **/
+
+
+</style>
+</head>
+<body class="error404 wp-embed-responsive wp-theme-hello-elementor eio-default ehf-template-hello-elementor ehf-stylesheet-hello-elementor jkit-color-scheme hello-elementor-default elementor-default elementor-kit-1973">
+
+		<!-- Google Tag Manager (noscript) snippet toegevoegd door Site Kit -->
+		<noscript>
+			<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NP2GGH9F" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+		</noscript>
+		<!-- Einde Google Tag Manager (noscript) snippet toegevoegd door Site Kit -->
+		<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NP2GGH9F"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<a class="skip-link screen-reader-text" href="#content">Ga naar de inhoud</a>
+
+		<header data-elementor-type="header" data-elementor-id="7255" class="elementor elementor-7255 elementor-location-header" data-elementor-post-type="elementor_library">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-62ec0cf elementor-section-content-middle elementor-section-full_width elementor-hidden-desktop elementor-section-height-default elementor-section-height-default" data-id="62ec0cf" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-e31eaf4" data-id="e31eaf4" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-11b89f2 elementor-widget elementor-widget-image" data-id="11b89f2" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+																<a href="https://dansschoolfresh.com">
+							<img alt="Fresh_Logo_footer2" loading="lazy" src="https://dansschoolfresh.com/wp-content/uploads/2025/05/Fresh_Logo_footer2.webp" title="Fresh_Logo_footer2">								</a>
+															</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-370a698" data-id="370a698" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-d8394bf elementor-widget elementor-widget-jkit_nav_menu" data-id="d8394bf" data-element_type="widget" data-e-type="widget" data-widget_type="jkit_nav_menu.default">
+				<div class="elementor-widget-container">
+					<div  class="jeg-elementor-kit jkit-nav-menu break-point-tablet submenu-click-title jeg_module_7749__6b1a561fd3187"  data-item-indicator="PGkgYXJpYS1oaWRkZW49InRydWUiIGNsYXNzPSJpY29uIGljb24tY2hldnJvbi1kb3duIj48L2k+" data-item-indicator-token="0d2c6ce801a2be4041eaaccb91cb2ed9" data-jkit-nav-menu-api="1"><button aria-label="open-menu" class="jkit-hamburger-menu"><i aria-hidden="true" class="jki jki-bars-solid"></i></button>
+        <div class="jkit-menu-wrapper"><div class="jkit-menu-container"><ul id="menu-test" class="jkit-menu jkit-menu-direction-flex jkit-submenu-position-top"><li id="menu-item-2065" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-2065"><a href="https://dansschoolfresh.com">Home</a></li>
+<li id="menu-item-3012" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3012"><a href="https://dansschoolfresh.com/over-ons/">Over ons</a>
+<ul class="sub-menu">
+	<li id="menu-item-7571" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7571"><a href="/over-ons#docenten">Docenten</a></li>
+	<li id="menu-item-7572" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7572"><a href="/over-ons#vacatures">Vacatures</a></li>
+	<li id="menu-item-7758" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7758"><a href="https://dansschoolfresh.com/nieuws/">Nieuws</a></li>
+	<li id="menu-item-8370" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8370"><a href="https://dansschoolfresh.com/algemene-voorwaarden/">Algemene voorwaarden</a></li>
+</ul>
+</li>
+<li id="menu-item-5654" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-5654"><a href="https://dansschoolfresh.com/lesaanbod/">Lesaanbod</a>
+<ul class="sub-menu">
+	<li id="menu-item-7374" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7374"><a href="https://dansschoolfresh.com/afrodance/">Afrodance</a></li>
+	<li id="menu-item-7375" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7375"><a href="https://dansschoolfresh.com/breakdance/">Breakdance</a></li>
+	<li id="menu-item-8437" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8437"><a href="https://dansschoolfresh.com/commercial/">Commercial</a></li>
+	<li id="menu-item-7376" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7376"><a href="https://dansschoolfresh.com/hiphop/">Hiphop</a></li>
+	<li id="menu-item-7377" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7377"><a href="https://dansschoolfresh.com/kidsdance-2/">Kidsdance</a></li>
+	<li id="menu-item-7378" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7378"><a href="https://dansschoolfresh.com/minimoves/">Minimoves</a></li>
+	<li id="menu-item-7379" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7379"><a href="https://dansschoolfresh.com/modern-3/">Modern</a></li>
+	<li id="menu-item-7380" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7380"><a href="https://dansschoolfresh.com/ouderengym/">Ouderengym</a></li>
+	<li id="menu-item-7381" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7381"><a href="https://dansschoolfresh.com/streetdance/">Streetdance</a></li>
+</ul>
+</li>
+<li id="menu-item-2875" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2875"><a href="https://dansschoolfresh.com/lesrooster/">Lesrooster</a></li>
+<li id="menu-item-6757" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6757"><a href="https://dansschoolfresh.com/shows/">Shows</a></li>
+<li id="menu-item-7876" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-7876"><a href="https://dansschoolfresh.com/workshops/">Workshops</a>
+<ul class="sub-menu">
+	<li id="menu-item-7877" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7877"><a href="https://dansschoolfresh.com/workshops#kinderfeestjes">Kinderfeestjes</a></li>
+	<li id="menu-item-7878" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7878"><a href="https://dansschoolfresh.com/workshops#school">Schoolworkshops</a></li>
+	<li id="menu-item-7879" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7879"><a href="https://dansschoolfresh.com/workshops#huwelijk">Huwelijksdans</a></li>
+	<li id="menu-item-7880" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7880"><a href="https://dansschoolfresh.com/workshops#vrijgezel">Vrijgezellenfeest</a></li>
+</ul>
+</li>
+<li id="menu-item-7900" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7900"><a href="https://dansschoolfresh.com/boekingen/">Boekingen</a></li>
+<li id="menu-item-2045" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2045"><a href="https://dansschoolfresh.com/inschrijven/">Lidmaatschap</a>
+<ul class="sub-menu">
+	<li id="menu-item-2048" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2048"><a href="https://dansschoolfresh.com/tarieven/">Tarieven</a></li>
+	<li id="menu-item-3018" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3018"><a href="https://dansschoolfresh.com/lesrooster/">Proefles</a></li>
+	<li id="menu-item-3017" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3017"><a href="https://dansschoolfresh.com/inschrijven/">Inschrijven</a></li>
+	<li id="menu-item-3016" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3016"><a href="https://dansschoolfresh.com/uitschrijven/">Uitschrijven</a></li>
+</ul>
+</li>
+<li id="menu-item-2063" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2063"><a href="https://dansschoolfresh.com/contact/">Contact</a>
+<ul class="sub-menu">
+	<li id="menu-item-7611" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7611"><a href="https://dansschoolfresh.com/faq/">FAQ</a></li>
+</ul>
+</li>
+</ul></div>
+            <div class="jkit-nav-identity-panel">
+                <div class="jkit-nav-site-title"><a aria-label="Home Link" class="jkit-nav-logo" href="https://dansschoolfresh.com"><img alt="" class="attachment-full size-full" decoding="async" height="127" loading="lazy" src="https://dansschoolfresh.com/wp-content/uploads/2021/07/Fresh_Logo_footer2.png" width="127"></a></div>
+                <button aria-label="close-menu" class="jkit-close-menu"><i aria-hidden="true" class="fas fa-times"></i></button>
+            </div>
+        </div>
+        <div class="jkit-overlay"></div></div><script>(window.jkitNavMenuIndicators=window.jkitNavMenuIndicators||{})["jeg_module_7749__6b1a561fd3187"]={template:"PGkgYXJpYS1oaWRkZW49InRydWUiIGNsYXNzPSJpY29uIGljb24tY2hldnJvbi1kb3duIj48L2k+",token:"0d2c6ce801a2be4041eaaccb91cb2ed9"};</script>				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-ddf3846 elementor-hidden-phone elementor-hidden-tablet" data-id="ddf3846" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-684310d elementor-shape-circle e-grid-align-right elementor-hidden-phone elementor-grid-0 elementor-widget elementor-widget-social-icons" data-id="684310d" data-element_type="widget" data-e-type="widget" data-widget_type="social-icons.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-social-icons-wrapper elementor-grid" role="list">
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-facebook-f elementor-animation-shrink elementor-repeater-item-9bffea0" href="https://www.facebook.com/DansschoolFresh/" target="_blank">
+						<span class="elementor-screen-only">Facebook-f</span>
+						<i aria-hidden="true" class="fab fa-facebook-f"></i>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-animation-shrink elementor-repeater-item-9058f94" href="https://instagram.com/dansschoolfresh" target="_blank">
+						<span class="elementor-screen-only">Instagram</span>
+						<i aria-hidden="true" class="fab fa-instagram"></i>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-animation-shrink elementor-repeater-item-53e68eb" href="https://www.youtube.com/channel/UC2nQHK4a7PYqG-UHoIpUraQ" target="_blank">
+						<span class="elementor-screen-only">Youtube</span>
+						<i aria-hidden="true" class="fab fa-youtube"></i>					</a>
+				</span>
+					</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-b8b01ea elementor-section-content-middle elementor-section-full_width elementor-hidden-tablet elementor-hidden-phone elementor-section-height-default elementor-section-height-default" data-id="b8b01ea" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-7f4324f" data-id="7f4324f" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-587fc33 elementor-widget elementor-widget-image" data-id="587fc33" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+																<a href="https://dansschoolfresh.com">
+							<img alt="Fresh_Logo_footer2" loading="lazy" src="https://dansschoolfresh.com/wp-content/uploads/2025/05/Fresh_Logo_footer2.webp" title="Fresh_Logo_footer2">								</a>
+															</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-82959d4" data-id="82959d4" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-60247b7 elementor-widget elementor-widget-jkit_nav_menu" data-id="60247b7" data-element_type="widget" data-e-type="widget" data-widget_type="jkit_nav_menu.default">
+				<div class="elementor-widget-container">
+					<div  class="jeg-elementor-kit jkit-nav-menu break-point-tablet submenu-click-title jeg_module_7749_1_6b1a561fd81d9"  data-item-indicator="PGkgYXJpYS1oaWRkZW49InRydWUiIGNsYXNzPSJpY29uIGljb24tY2hldnJvbi1kb3duIj48L2k+" data-item-indicator-token="e91888e64106a8abad700580c7faa293" data-jkit-nav-menu-api="1"><button aria-label="open-menu" class="jkit-hamburger-menu"><i aria-hidden="true" class="jki jki-bars-solid"></i></button>
+        <div class="jkit-menu-wrapper"><div class="jkit-menu-container"><ul id="menu-test-1" class="jkit-menu jkit-menu-direction-flex jkit-submenu-position-top"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-2065"><a href="https://dansschoolfresh.com">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3012"><a href="https://dansschoolfresh.com/over-ons/">Over ons</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7571"><a href="/over-ons#docenten">Docenten</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7572"><a href="/over-ons#vacatures">Vacatures</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7758"><a href="https://dansschoolfresh.com/nieuws/">Nieuws</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8370"><a href="https://dansschoolfresh.com/algemene-voorwaarden/">Algemene voorwaarden</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-5654"><a href="https://dansschoolfresh.com/lesaanbod/">Lesaanbod</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7374"><a href="https://dansschoolfresh.com/afrodance/">Afrodance</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7375"><a href="https://dansschoolfresh.com/breakdance/">Breakdance</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8437"><a href="https://dansschoolfresh.com/commercial/">Commercial</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7376"><a href="https://dansschoolfresh.com/hiphop/">Hiphop</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7377"><a href="https://dansschoolfresh.com/kidsdance-2/">Kidsdance</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7378"><a href="https://dansschoolfresh.com/minimoves/">Minimoves</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7379"><a href="https://dansschoolfresh.com/modern-3/">Modern</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7380"><a href="https://dansschoolfresh.com/ouderengym/">Ouderengym</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7381"><a href="https://dansschoolfresh.com/streetdance/">Streetdance</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2875"><a href="https://dansschoolfresh.com/lesrooster/">Lesrooster</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6757"><a href="https://dansschoolfresh.com/shows/">Shows</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-7876"><a href="https://dansschoolfresh.com/workshops/">Workshops</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7877"><a href="https://dansschoolfresh.com/workshops#kinderfeestjes">Kinderfeestjes</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7878"><a href="https://dansschoolfresh.com/workshops#school">Schoolworkshops</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7879"><a href="https://dansschoolfresh.com/workshops#huwelijk">Huwelijksdans</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7880"><a href="https://dansschoolfresh.com/workshops#vrijgezel">Vrijgezellenfeest</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7900"><a href="https://dansschoolfresh.com/boekingen/">Boekingen</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2045"><a href="https://dansschoolfresh.com/inschrijven/">Lidmaatschap</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2048"><a href="https://dansschoolfresh.com/tarieven/">Tarieven</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3018"><a href="https://dansschoolfresh.com/lesrooster/">Proefles</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3017"><a href="https://dansschoolfresh.com/inschrijven/">Inschrijven</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3016"><a href="https://dansschoolfresh.com/uitschrijven/">Uitschrijven</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2063"><a href="https://dansschoolfresh.com/contact/">Contact</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7611"><a href="https://dansschoolfresh.com/faq/">FAQ</a></li>
+</ul>
+</li>
+</ul></div>
+            <div class="jkit-nav-identity-panel">
+                <div class="jkit-nav-site-title"><a aria-label="Home Link" class="jkit-nav-logo" href="https://dansschoolfresh.com"></a></div>
+                <button aria-label="close-menu" class="jkit-close-menu"><i aria-hidden="true" class="fas fa-times"></i></button>
+            </div>
+        </div>
+        <div class="jkit-overlay"></div></div><script>(window.jkitNavMenuIndicators=window.jkitNavMenuIndicators||{})["jeg_module_7749_1_6b1a561fd81d9"]={template:"PGkgYXJpYS1oaWRkZW49InRydWUiIGNsYXNzPSJpY29uIGljb24tY2hldnJvbi1kb3duIj48L2k+",token:"e91888e64106a8abad700580c7faa293"};</script>				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-873ea6c elementor-hidden-phone elementor-hidden-tablet" data-id="873ea6c" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-315087a elementor-shape-circle e-grid-align-right elementor-grid-0 elementor-widget elementor-widget-social-icons" data-id="315087a" data-element_type="widget" data-e-type="widget" data-widget_type="social-icons.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-social-icons-wrapper elementor-grid" role="list">
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-animation-shrink elementor-repeater-item-9058f94" href="https://instagram.com/dansschoolfresh" target="_blank">
+						<span class="elementor-screen-only">Instagram</span>
+						<i aria-hidden="true" class="fab fa-instagram"></i>					</a>
+				</span>
+							<span class="elementor-grid-item" role="listitem">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-animation-shrink elementor-repeater-item-53e68eb" href="https://www.youtube.com/channel/UC2nQHK4a7PYqG-UHoIpUraQ" target="_blank">
+						<span class="elementor-screen-only">Youtube</span>
+						<i aria-hidden="true" class="fab fa-youtube"></i>					</a>
+				</span>
+					</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</header>
+		<main id="content" class="site-main">
+
+			<div class="page-header">
+			<h1 class="entry-title">Deze pagina kon niet worden gevonden.</h1>
+		</div>
+	
+	<div class="page-content">
+		<p>Het lijkt erop dat er niets is gevonden op deze locatie.</p>
+	</div>
+
+</main>
+		<footer data-elementor-type="footer" data-elementor-id="7242" class="elementor elementor-7242 elementor-location-footer" data-elementor-post-type="elementor_library">
+					<section class="elementor-section elementor-top-section elementor-element elementor-element-93034d6 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="93034d6" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-8e554f8" data-id="8e554f8" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="elementor-section elementor-inner-section elementor-element elementor-element-e49ae7f elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="e49ae7f" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-195636e" data-id="195636e" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-d792d45 elementor-widget elementor-widget-image" data-id="d792d45" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img alt="" class="attachment-large size-large wp-image-8039" decoding="async" height="127" src="https://dansschoolfresh.com/wp-content/uploads/2025/05/Fresh_Logo_footer2.webp" width="127">															</div>
+				</div>
+				<div class="elementor-element elementor-element-cf12f60 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="cf12f60" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<a href="https://maps.app.goo.gl/7xudetYYdGsBzwEo9">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-map-marker-alt"></i>						</span>
+										<span class="elementor-icon-list-text">Hoofdlocatie: Houtstraat 17<br>6001 SJ Weert</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="mailto:sophie@dansschoolfresh.com">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-envelope"></i>						</span>
+										<span class="elementor-icon-list-text">sophie@dansschoolfresh.com</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="tel:0638001782">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-phone-alt"></i>						</span>
+										<span class="elementor-icon-list-text">+316 38 00 17 82</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-d164719 elementor-hidden-mobile" data-id="d164719" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-8f90cd2 elementor-widget elementor-widget-heading" data-id="8f90cd2" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Snel naar</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-cc06a05 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="cc06a05" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<a href="https://dansschoolfresh.com/over-ons/">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-chevron-right"></i>						</span>
+										<span class="elementor-icon-list-text">Over </span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://dansschoolfresh.com/lesaanbod/">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-chevron-right"></i>						</span>
+										<span class="elementor-icon-list-text">Lesaanbod</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://dansschoolfresh.com/lesroosters/">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-chevron-right"></i>						</span>
+										<span class="elementor-icon-list-text">Lesroosters</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://dansschoolfresh.com/tarieven/">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-chevron-right"></i>						</span>
+										<span class="elementor-icon-list-text">Tarieven</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://dansschoolfresh.com/contact/">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-chevron-right"></i>						</span>
+										<span class="elementor-icon-list-text">Contact</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-60e2274" data-id="60e2274" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-69719a8 elementor-widget elementor-widget-heading" data-id="69719a8" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Locaties &amp; lesroosters</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-362fa1f elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="362fa1f" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<a href="https://dansschoolfresh.com/dansschool-weert/">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-chevron-right"></i>						</span>
+										<span class="elementor-icon-list-text">Weert</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://dansschoolfresh.com/dansschool-stramproy/">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-chevron-right"></i>						</span>
+										<span class="elementor-icon-list-text">Stramproy</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-1d94713 elementor-hidden-mobile" data-id="1d94713" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-71690b0 elementor-widget elementor-widget-heading" data-id="71690b0" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+					<h4 class="elementor-heading-title elementor-size-default">Algemene informatie</h4>				</div>
+				</div>
+				<div class="elementor-element elementor-element-4910d24 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="4910d24" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<a href="https://dansschoolfresh.com/faq/">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-chevron-right"></i>						</span>
+										<span class="elementor-icon-list-text">FAQ</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://dansschoolfresh.com/inschrijven/">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-chevron-right"></i>						</span>
+										<span class="elementor-icon-list-text">Inschrijven</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://dansschoolfresh.com/lesrooster/">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-chevron-right"></i>						</span>
+										<span class="elementor-icon-list-text">Proefles</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://dansschoolfresh.com/shows/">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-chevron-right"></i>						</span>
+										<span class="elementor-icon-list-text">Shows</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-a9c0f72 elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="a9c0f72" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-7577ad2" data-id="7577ad2" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-d6f7d81 elementor-widget elementor-widget-text-editor" data-id="d6f7d81" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p>Copyright © 2025</p>								</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-262c790" data-id="262c790" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-67c8792 elementor-widget elementor-widget-text-editor" data-id="67c8792" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+									<p><a href="https://dansschoolfresh.com//informatie/algemene-voorwaarden/">Algemene voorwaarden</a></p>								</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				</footer>
+		
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hello-elementor/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<!-- Custom Facebook Feed JS -->
+<script type="text/javascript">var cffajaxurl = "https://dansschoolfresh.com/wp-admin/admin-ajax.php";
+var cfflinkhashtags = "true";
+</script>
+		 <div class="preloader-plus"> 			<div class="prog-bar-wrapper">
+				<div class="prog-bar-bg"></div>
+				<div class="prog-bar"></div>
+			</div> 			 <div class="preloader-content"> 
+ <div class="lds-css ng-scope">
+   <div class="lds-dual-ring preloader-plus-default-icons">
+     <div></div>
+   </div>
+ <style type="text/css">@keyframes lds-dual-ring {
+   0% {
+     -webkit-transform: rotate(0);
+     transform: rotate(0);
+   }
+   100% {
+     -webkit-transform: rotate(360deg);
+     transform: rotate(360deg);
+   }
+ }
+ @-webkit-keyframes lds-dual-ring {
+   0% {
+     -webkit-transform: rotate(0);
+     transform: rotate(0);
+   }
+   100% {
+     -webkit-transform: rotate(360deg);
+     transform: rotate(360deg);
+   }
+ }
+ .lds-dual-ring div {
+   width: 100%;
+   height: 100%;
+   border-radius: 50%;
+   border: 8px solid #000;
+   border-color: #4285b9 transparent #4285b9 transparent;
+   -webkit-animation: lds-dual-ring 1s linear infinite;
+   animation: lds-dual-ring 1s linear infinite;
+ }
+ </style></div>
+
+			 </div>
+		 </div> <!-- Instagram Feed JS -->
+<script type="text/javascript">
+var sbiajaxurl = "https://dansschoolfresh.com/wp-admin/admin-ajax.php";
+</script>
+			<script>
+				( () => {
+					const lazyloadRunObserver = () => {
+						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+							entries.forEach( ( entry ) => {
+								if ( entry.isIntersecting ) {
+									let lazyloadBackground = entry.target;
+									if( lazyloadBackground ) {
+										lazyloadBackground.classList.add( 'e-lazyloaded' );
+									}
+									lazyloadBackgroundObserver.unobserve( entry.target );
+								}
+							});
+						}, { rootMargin: '200px 0px 200px 0px' } );
+						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+							lazyloadBackgroundObserver.observe( lazyloadBackground );
+						} );
+					};
+					const events = [
+						'DOMContentLoaded',
+						'elementor/lazyload/observe',
+					];
+					events.forEach( ( event ) => {
+						document.addEventListener( event, lazyloadRunObserver );
+					} );
+				} )();
+			</script>
+			<script id="cffscripts-js-extra">
+var cffElementorData = {"feeds":[],"feed_url":"https://dansschoolfresh.com/wp-admin/admin.php?page=cff-feed-builder","is_pro_active":""};
+//# sourceURL=cffscripts-js-extra
+</script>
+<script id="cffscripts-js" src="https://dansschoolfresh.com/wp-content/plugins/custom-facebook-feed/assets/js/cff-scripts.min.js?ver=4.17.0"></script>
+<script id="elementor-webpack-runtime-js" src="https://dansschoolfresh.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.3"></script>
+<script id="elementor-frontend-modules-js" src="https://dansschoolfresh.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.3"></script>
+<script id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script id="jquery-ui-core-js" src="https://dansschoolfresh.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2"></script>
+<script id="elementor-frontend-js-extra">
+var EAELImageMaskingConfig = {"svg_dir_url":"https://dansschoolfresh.com/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/img/image-masking/svg-shapes/"};
+//# sourceURL=elementor-frontend-js-extra
+</script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Deel via Facebook","shareOnX":"Delen op X","pinIt":"Pin dit","download":"Downloaden","downloadImage":"Download afbeelding","fullscreen":"Volledig scherm","zoom":"Zoom","share":"Delen","playVideo":"Video afspelen","previous":"Vorige","next":"Volgende","close":"Sluiten","a11yCarouselPrevSlideMessage":"Vorige slide","a11yCarouselNextSlideMessage":"Volgende slide","a11yCarouselFirstSlideMessage":"Ga naar de eerste slide","a11yCarouselLastSlideMessage":"Ga naar de laatste slide","a11yCarouselPaginationBulletMessage":"Ga naar slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobiel portret","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobiel landschap","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet portret","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet landschap","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Breedbeeld","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},
+"hasCustomBreakpoints":false},"version":"4.4.3","is_static":false,"experimentalFeatures":{"additional_custom_breakpoints":true,"theme_builder_v2":true,"e_mcp_revision_snapshots":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true},"urls":{"assets":"https:\/\/dansschoolfresh.com\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/dansschoolfresh.com\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/dansschoolfresh.com\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"a9ef53d288","atomicFormsSendForm":"79c4151a83"},"swiperClass":"swiper","settings":{"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes"},"post":{"id":0,"title":"Pagina niet gevonden - Dansschool Fresh","excerpt":""}};
+//# sourceURL=elementor-frontend-js-before
+</script>
+<script id="elementor-frontend-js" src="https://dansschoolfresh.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.3"></script>
+<script id="elementor-frontend-js-after">
+var jkit_ajax_url = "https://dansschoolfresh.com/?jkit-ajax-request=jkit_elements", jkit_nonce = "11df778e34";
+//# sourceURL=elementor-frontend-js-after
+</script>
+<script id="googlesitekit-events-provider-content-events-js-before">
+window._googlesitekit = window._googlesitekit || {};
+window._googlesitekit.contentEvents = {"postID":0,"isReadableSinglePost":false,"hasVimeoEmbed":false,"wordCount":0,"estimatedReadTimeSeconds":0,"isLastPageOfMultiPagePost":false,"readTimeThresholdPercent":85,"minimumReadTimeSeconds":5};
+//# sourceURL=googlesitekit-events-provider-content-events-js-before
+</script>
+<script id="googlesitekit-events-provider-content-events-js" src="https://dansschoolfresh.com/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js" defer></script>
+<script id="jkit-elementor-ready-js-after">
+(function (window) {
+    if (window.jkitElementorReady) {
+        return;
+    }
+
+    var registrations = {};
+
+    window.jkitElementorReady = {
+        register: function (handle, Handler, actions) {
+            if (registrations[handle]) {
+                return;
+            }
+
+            // jQuery may itself be delayed when this inline helper first runs.
+            var $ = window.jQuery;
+            registrations[handle] = true;
+            var initialized = new WeakSet();
+
+            function ready($element) {
+                var element = $element && $element[0];
+                if (!element || initialized.has(element)) {
+                    return;
+                }
+
+                // A new DOM node on an Elementor rerender gets a new handler.
+                // Mark only after construction succeeds so a later ready can retry.
+                window.elementorFrontend.elementsHandler.addHandler(Handler, { $element: $element });
+                initialized.add(element);
+            }
+
+            function attach() {
+                if (!window.elementorFrontend || !window.elementorFrontend.hooks || !window.elementorFrontend.elementsHandler) {
+                    return false;
+                }
+
+                actions.forEach(function (action) {
+                    window.elementorFrontend.hooks.addAction(action, ready);
+                });
+
+                return true;
+            }
+
+            // Elementor creates hooks/elementsHandler immediately before it emits
+            // elementor/frontend/init, then performs its first ready scan.
+            if (!attach()) {
+                $(window).one('elementor/frontend/init', attach);
+                return;
+            }
+
+            // The init event has already passed. Replay only this handler for
+            // existing matching nodes, without dispatching other ready actions.
+            actions.forEach(function (action) {
+                var type = action.slice('frontend/element_ready/'.length);
+                var selector = type.indexOf('.') === -1
+                    ? '[data-element_type="' + type + '"]'
+                    : '[data-element_type="widget"][data-widget_type="' + type + '"]';
+
+                $(selector).each(function () {
+                    ready($(this));
+                });
+            });
+        }
+    };
+})(window);
+//# sourceURL=jkit-elementor-ready-js-after
+</script>
+<script id="jkit-element-navmenu-js" src="https://dansschoolfresh.com/wp-content/plugins/jeg-elementor-kit/assets/js/elements/nav-menu.js?ver=3.3.2"></script>
+<script id="eael-general-js-extra">
+var localize = {"ajaxurl":"https://dansschoolfresh.com/wp-admin/admin-ajax.php","nonce":"e1f094dc68","i18n":{"added":"Toegevoegd ","compare":"Vergelijk","loading":"Aan het laden..."},"eael_translate_text":{"required_text":"is een vereist veld","invalid_text":"Ongeldig","billing_text":"Facturering","shipping_text":"Verzending","fg_mfp_counter_text":"van"},"page_permalink":"https://dansschoolfresh.com/dansschool-fresh-is-verhuisd/","cart_redirectition":"","cart_page_url":"","el_breakpoints":{"mobile":{"label":"Mobiel portret","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobiel landschap","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet portret","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet landschap","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Breedbeeld","value":2400,"default_value":2400,"direction":"min","is_enabled":false}}};
+//# sourceURL=eael-general-js-extra
+</script>
+<script id="eael-general-js" src="https://dansschoolfresh.com/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/js/view/general.min.js?ver=6.8.12"></script>
+<script id="wp-hooks-js" src="https://dansschoolfresh.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://dansschoolfresh.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="elementor-pro-frontend-js-before">
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/dansschoolfresh.com\/wp-admin\/admin-ajax.php","nonce":"1475d1b1dd","urls":{"assets":"https:\/\/dansschoolfresh.com\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/dansschoolfresh.com\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},
+"facebook_sdk":{"lang":"nl_NL","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/dansschoolfresh.com\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+//# sourceURL=elementor-pro-frontend-js-before
+</script>
+<script id="elementor-pro-frontend-js" src="https://dansschoolfresh.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.4.3"></script>
+<script id="pro-elements-handlers-js" src="https://dansschoolfresh.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.4.3"></script>
+
+</body>
+</html>

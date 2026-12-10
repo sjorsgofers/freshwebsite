@@ -1,0 +1,34 @@
+{https://maps.app.goo.gl/7xudetYYdGsBzwEo9} 
+ Hoofdlocatie: Houtstraat 17
+6001 SJ Weert
+ {mailto:sophie@dansschoolfresh.com} 
+ sophie@dansschoolfresh.com
+ {tel:0638001782} 
+ +316 38 00 17 82
+## [h4] Snel naar
+ {/over-ons/} 
+ Over 
+ {/lesaanbod/} 
+ Lesaanbod
+ {/lesroosters/} 
+ Lesroosters
+ {/tarieven/} 
+ Tarieven
+ {/contact/} 
+ Contact
+## [h4] Locaties & lesroosters
+ {/dansschool-weert/} 
+ Weert
+ {/dansschool-stramproy/} 
+ Stramproy
+## [h4] Algemene informatie
+ {/faq/} 
+ FAQ
+ {/inschrijven/} 
+ Inschrijven
+ {/lesrooster/} 
+ Proefles
+ {/shows/} 
+ Shows
+ Copyright © 2025
+ {//informatie/algemene-voorwaarden/} Algemene voorwaarden

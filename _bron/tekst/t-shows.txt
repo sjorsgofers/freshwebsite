@@ -1,0 +1,52 @@
+{#content} Ga naar de inhoud
+## [h1] Shows
+## [h2] show informatie
+## [h3] kerstshow 2026
+ {/kerstshow-2026/} 
+ alles over de kerstshow
+ {/shows/jungle-eindshow-2026/} 
+## [h2] {/shows/jungle-eindshow-2026/} Fresh Eindshow 2026: Jungle
+ 19, 20 en 21 juni 2026
+ {/shows/fresh-masterclass-freedom/} 
+## [h2] {/shows/fresh-masterclass-freedom/} Fresh Masterclass: Freedom
+ 4 april 2026
+ {/shows/fresh-high-school/} 
+## [h2] {/shows/fresh-high-school/} Fresh High School
+ 28 en 29 juni 2025
+ {/shows/fresh-masterclass/} 
+## [h2] {/shows/fresh-masterclass/} Fresh Masterclass
+ 17 november 2024
+ {/shows/fresh-fest/} 
+## [h2] {/shows/fresh-fest/} Fresh Fest
+ 28 en 29 juni 2024
+ {/shows/eindshow-2023-circus/} 
+## [h2] {/shows/eindshow-2023-circus/} Eindshow 2023: Circus
+ 1 en 2 juli 2023
+## [h2] vr 19 juni tot zo 21 juni 2026
+## [h3] Ook meedansen op het podium?
+ Elk schooljaar sluiten we bij Dansschool Fresh feestelijk af met een spectaculaire theatershow in het Munttheater in Weert. Hier schitteren onze beginners, gevorderden én wedstrijdteams op het grote podium!
+Schrijf je in bij Dansschool Fresh en dans volgend jaar ook mee!
+ {/inschrijven/} 
+ Inschrijven
+## [h2] Eindshow
+ Bij Dansschool Fresh hebben we één keer per jaar aan het einde van het seizoen een grote theatershow in het Munttheater in Weert. Hier kunnen bijna alle dansgroepen aan mee doen!
+## [h2] Kerstshow
+ Bij Dansschool Fresh hebben we één keer per jaar in December een kerstshow in het Munttheater in Weert. Een mooi moment voor de feestdagen om samen te genieten van een familieshow.  
+## [h2] masterclass
+ Dansschool Fresh heeft onwijs veel talent in huis, niet alleen de leerlingen maar ook de docenten hebben bijzonder veel danservaring. Daarom willen we dit talent een bijzonder podium bieden. Het is een voorstelling waar de liefde voor dans voorop staat en voelbaar zal zijn, dans van het allerhoogste niveau. 
+## [h5] Join our fresh family
+## [h2] dans mee in de volgende show!
+ Bij Dansschool Fresh staat dansen met plezier voorop. Ontdek jouw favoriete les en wie weet sta jij volgend jaar ook te stralen op het podium! 
+ {//inschrijven-proefles/} 
+ Gratis proefles
+ {/tarieven/} 
+ Ontdek onze memberships
+
+IMG:
+https://dansschoolfresh.com/wp-content/uploads/2026/06/AnoukAdindaFotografie.Dansshow1jungle-79-1024x652.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/07/Fresh-11-1-1024x683.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/09/Anouk-Adinda-Fotografie.-Dansshow-Fresh-3-2-1024x653.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/07/Fresh-4757-1024x683.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/05/Fresh-9925-scaled-e1746086764613-1024x567.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/05/Dansvoorstelling-0608-2.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/09/Anouk-Adinda-Fotografie.-Dansshow-Fresh-3-5-scaled.jpg

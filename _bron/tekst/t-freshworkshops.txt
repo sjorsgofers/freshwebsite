@@ -1,0 +1,158 @@
+{} Home
+ {/over-ons/} Over ons
+ {/over-ons#docenten} Docenten
+ {/over-ons#vacatures} Vacatures
+ {/nieuws/} Nieuws
+ {/algemene-voorwaarden/} Algemene voorwaarden
+ {/lesaanbod/} Lesaanbod
+ {/afrodance/} Afrodance
+ {/breakdance/} Breakdance
+ {/commercial/} Commercial
+ {/hiphop/} Hiphop
+ {/kidsdance-2/} Kidsdance
+ {/minimoves/} Minimoves
+ {/modern-3/} Modern
+ {/ouderengym/} Ouderengym
+ {/streetdance/} Streetdance
+ {/lesrooster/} Lesrooster
+ {/shows/} Shows
+ {/workshops/} Workshops
+ {/workshops#kinderfeestjes} Kinderfeestjes
+ {/workshops#school} Schoolworkshops
+ {/workshops#huwelijk} Huwelijksdans
+ {/workshops#vrijgezel} Vrijgezellenfeest
+ {/boekingen/} Boekingen
+ {/inschrijven/} Lidmaatschap
+ {/tarieven/} Tarieven
+ {/lesrooster/} Proefles
+ {/inschrijven/} Inschrijven
+ {/uitschrijven/} Uitschrijven
+ {/contact/} Contact
+ {/faq/} FAQ
+ {} 
+ {https://www.facebook.com/DansschoolFresh/} 
+ Facebook-f
+ {https://instagram.com/dansschoolfresh} 
+ Instagram
+ {https://www.youtube.com/channel/UC2nQHK4a7PYqG-UHoIpUraQ} 
+ Youtube
+ {} Home
+ {/over-ons/} Over ons
+ {/over-ons#docenten} Docenten
+ {/over-ons#vacatures} Vacatures
+ {/nieuws/} Nieuws
+ {/algemene-voorwaarden/} Algemene voorwaarden
+ {/lesaanbod/} Lesaanbod
+ {/afrodance/} Afrodance
+ {/breakdance/} Breakdance
+ {/commercial/} Commercial
+ {/hiphop/} Hiphop
+ {/kidsdance-2/} Kidsdance
+ {/minimoves/} Minimoves
+ {/modern-3/} Modern
+ {/ouderengym/} Ouderengym
+ {/streetdance/} Streetdance
+ {/lesrooster/} Lesrooster
+ {/shows/} Shows
+ {/workshops/} Workshops
+ {/workshops#kinderfeestjes} Kinderfeestjes
+ {/workshops#school} Schoolworkshops
+ {/workshops#huwelijk} Huwelijksdans
+ {/workshops#vrijgezel} Vrijgezellenfeest
+ {/boekingen/} Boekingen
+ {/inschrijven/} Lidmaatschap
+ {/tarieven/} Tarieven
+ {/lesrooster/} Proefles
+ {/inschrijven/} Inschrijven
+ {/uitschrijven/} Uitschrijven
+ {/contact/} Contact
+ {/faq/} FAQ
+ {} 
+ {https://www.facebook.com/DansschoolFresh/} 
+ Facebook-f
+ {https://instagram.com/dansschoolfresh} 
+ Instagram
+ {https://www.youtube.com/channel/UC2nQHK4a7PYqG-UHoIpUraQ} 
+ Youtube
+## [h2] KINDERFEEST / workshopS
+## [h2] De leukste kinderfeestjes
+ Vier je {https://www.freshworkshops.nl/workshops/workshops-kinderfeestje/} kinderfeestje bij Dansschool Fresh! 
+Kies een dansstijl naar keuze, streetdance, hiphop of breakdance. Je kunt natuurlijk ook kiezen voor een cool Tiktok feestje, waarin je de nieuwste dansjes van Tiktok leert. 
+## [h3] WAT KUN JE BIJ ONS BOEKEN?
+ Kinderfeestjes; bestaand uit diverse dans- en sportstijlen.
+ Invulling voor onderwijsproject, CKVdag of dergelijke
+ Vrijgezellenfeesten, personeelsdagen of teambuildingworkshops
+ Ben je op zoek naar leuke dans, sport of andere kunst en cultuur workshops?
+Dan ben je bij Dansschool  {http://www.freshworkshops.nl/} Fresh aan het goede adres! Dansschool Fresh is de beste workshopaanbieder met een urban state of mind. We bieden allerlei workshops aan van {https://www.freshworkshops.nl/workshops/breakdance-workshop/} breakdance, {https://www.freshworkshops.nl/workshops/breakdance-workshop/} hiphop en {https://www.freshworkshops.nl/workshops/streetdance-workshop/} streetdance. Op zoek naar een leuke invulling voor een {https://www.freshworkshops.nl/onderwijs/voortgezet-onderwijs/} CKV-dag of {https://www.freshworkshops.nl/workshops/workshops-kinderfeestje/} kinderfeestje? Er is van alles mogelijk bij Dansschool Fresh!
+## [h2] doelgroepen
+ Dansschool Fresh biedt workshops aan voor het basisonderwijs,
+voortgezet onderwijs, beroepsonderwijs (HBO-MBO), voor BSO’s,
+particulieren (kinderfeestjes, vrijgezellenfeesten, verjaardagen) en
+voor het bedrijfsleven (teambuilding, teamuitjes). De workshops
+worden qua inhoud en niveau aangepast aan de doelgroep.
+De workshops van Dansschool Fresh kunnen ook aan een thema
+gekoppeld worden. Denk bijvoorbeeld aan rekenen, samenwerken etc!
+## [h3] VOORDELEN FRESH WORKSHOPS
+ Flexibel in te plannen workshops, ook in het weekend of avonduren 
+ Workshops beschikbaar voor jong én oud
+ Zeker geschikt voor grote groepen
+ Ook mogelijk om workshops buiten uit te voeren
+ Gemengde leeftijden in een workshop mogelijk!
+## [h2] workshop boeken
+ Het belangrijkste bij Dansschool Fresh is dat je naast leren ook plezier kunt maken!
+Dansen is goed voor je conditie, ritmegevoel en lenigheid!
+Maak nieuwe vrienden of vriendinnen en kom gezellig meedoen.
+‘Join the Fresh Family’!
+ Voor- & achternaam 
+ E-mailadres 
+ Telefoonnummer 
+ Welke doelgroep 
+ Basisonderwijs
+ BSO
+ Voortgezet onderwijs
+ Beroepsonderwijs
+ Kinderfeest
+ Vrijgezellenfeest
+ Ander particulier
+ Bedrijfsleven
+ Verstuur
+## [h2] Blijf op de hoogte van het 
+laatste FRESH nieuws
+ Verstuur
+ Hoofdlocatie Dansschool Fresh Houtstraat 17, 6001 SJ Weert
+ sophie@dansschoolfresh.com
+ 06-38001782
+## [h4] Snel naar
+ {//over-ons/} 
+ Over 
+ {//lesaanbod/} 
+ Lesaanbod
+ {//lesroosters/} 
+ Lesroosters
+ {//informatie/kosten/} 
+ Tarieven
+ {//contact/} 
+ Contact
+## [h4] Locaties & lesroosters
+ {//informatie/dansschool-weert/} 
+ Weert
+ {//informatie/streetdance-stramproy/} 
+ Stramproy
+ {//informatie/dansles-meijel/} 
+ Meijel
+## [h4] Algemene informatie
+ {//nieuwspagina/} 
+ Laatste nieuws
+ {//informatie/vacatures/} 
+ Vacatures
+ {//inschrijven/} 
+ Inschrijven
+ {//freshworkshops/} 
+ Workshops
+
+IMG:
+https://dansschoolfresh.com/wp-content/uploads/2021/07/Fresh_Logo_footer2.png
+https://dansschoolfresh.com/wp-content/uploads/2021/07/IMG_4037.jpg
+https://dansschoolfresh.com/wp-content/uploads/2021/07/KJHE0956.jpg
+https://dansschoolfresh.com/wp-content/uploads/2021/07/KJHE1056.jpg
+https://dansschoolfresh.com/wp-content/uploads/2021/07/KJHE1067.jpg

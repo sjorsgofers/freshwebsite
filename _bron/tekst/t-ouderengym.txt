@@ -1,0 +1,39 @@
+{#content} Ga naar de inhoud
+## [h1] Ouderengym
+## [h2] ouderengym
+ Onze ouderengym is een gezellige en laagdrempelige les speciaal voor iedereen van 50 jaar en ouder. We combineren eenvoudige danspasjes, lichte aerobics en sportieve oefeningen die je helpen soepel en actief te blijven.
+Iedereen beweegt op zijn of haar eigen niveau. Kun je een oefening niet (volledig) meedoen? Dan zorgt de docent altijd voor een passend alternatief. Het draait om plezier, bewegen én om je goed voelen.
+Ben je iets jonger, maar spreekt de les je aan? Ook dan ben je van harte welkom om een gratis proefles te volgen!
+## [h3] Kenmerken Ouderengym
+ Iedere dinsdagochtend
+ Voor alle niveau's
+ Sportieve oefeningen, aerobics en danspasjes
+ Kosten vanaf €29,50 per maand
+## [h3] Ben jij benieuwd naar ouderengym?
+ Je bent van harte welkom om gratis een keer mee te doen! Ervaar zelf hoe leuk en laagdrempelig het is om in beweging te blijven, samen met anderen in een gezellige sfeer. De les is afgestemd op jouw tempo en niveau – meedoen is belangrijker dan perfect bewegen. Gewoon proberen dus!
+## [h3] KLEDINGADVIES LES
+ Binnenschoenen: gympen/sneakers of dergelijke
+ Een joggingbroek, sportlegging of andere losse broek
+ Shirtje/topje naar keuze
+## [h2] Gratis proefles
+ Benieuwd of Ouderengym iets voor jou is? Bij Dansschool Fresh kun je altijd een gratis proefles volgen om het zelf te ervaren. Zo ontdek je op een laagdrempelige manier of deze les bij je past.
+Plan eenvoudig zelf een gratis proefles via de knop hieronder en doe mee met één van onze energieke lessen!
+## [h3] Proefles aanvragen
+ {/lesrooster/?stijl=ouderengym} 
+ Plan een proefles
+## [h3] meer informatie? 
+ Hilde Lambers
+ {tel:0031642880820} 
+ +31 (0)6 42 88 08 20
+ {http://hilde@dansschoolfresh.com} 
+ hilde@dansschoolfresh.com
+## [h2] Join the FRESH Family
+ Schrijf je in bij Dansschool Fresh en start morgen al met jouw favoriete les!
+ {/inschrijven/} 
+ Ik wil mij inschrijven
+
+IMG:
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/senior-people-workout-with-personal-trainer-in-reh-2021-04-05-21-49-24-utc-pd80low0fy7txstbxapadxlx5orp9hsihyu5jerxyw-rhcn2lpfixm0hk3jy13bdqdhrfkvzwrldum172znaw.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/senior-people-workout-with-personal-trainer-in-reh-2021-04-05-21-49-16-utc-pd80low0fy7txstbxapadxlx5orp9hsihyu5jerxyw-rhcn2lpfixm0hk3jy13bdqdhrfkvzwrldum172znaw.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Schermafbeelding-2021-07-17-om-07.39.26-pd80low0fy7txstbxapadxlx5orp9hsihyu5jerxyw-rhcn2lpfixm0hk3jy13bdqdhrfkvzwrldum172znaw.webp
+https://dansschoolfresh.com/wp-content/uploads/2024/01/Eindvoorstelling-0747-1024x683.jpg

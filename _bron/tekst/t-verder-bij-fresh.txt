@@ -1,0 +1,12 @@
+/inschrijven/
+ "Ik ben al lid" -> abonnement-mutatiepagina
+ LET OP: de link van de mutatiepagina staat nog op "#".
+ Vervang de href bij de knop met data-doel="mutatie".
+ ============================================================ -->
+## [h1] Leuk dat je bij ons hebt gedanst!
+ Wil je verder dansen bij Fresh? Vertel ons even wie je bent:
+ {/inschrijven/} Ik ben nog geen lid
+ {/mutatie/} Ik ben al lid bij Fresh
+
+IMG:
+https://dansschoolfresh.com/wp-content/uploads/2025/05/Fresh_Logo_footer2.webp

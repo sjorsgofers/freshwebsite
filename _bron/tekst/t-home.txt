@@ -1,0 +1,82 @@
+{#content} Ga naar de inhoud
+## [h1] Dé dansschool van weert en omgeving
+  Bekijk ons lesaanbod en vraag direct een gratis proefles aan!
+ {/lesaanbod/} 
+ Lesaanbod
+ {/lesrooster/} 
+ Proefles
+## [h1] Dé dansschool van weert en omgeving
+  Bekijk ons lesaanbod en vraag direct een gratis proefles aan!
+ {/lesaanbod/} 
+ Lesaanbod
+ {/lesrooster/} 
+ Proefles
+## [h2] {https://maps.app.goo.gl/K6tDf6ENced4HaoF8} Dansschool Fresh is verhuisd: Kom langs op houtstraat 17 in weert!
+## [h2] DÉ Urban dansschool in Weert en omstreken
+ Onze enthousiaste en professionele dansdocenten bieden een plek waar iedereen, van peuter tot volwassene, zich veilig en prettig voelt en samen geniet van dansen en sporten. Van een uurtje per week sporten, tot onze show- en wedstrijdgroepen op topsportniveau, bij Dansschool Fresh is plek voor iedereen!
+Wat je leeftijd, ervaring of ambitie ook is, je bent van harte welkom in onze Fresh Family!
+ {/over-ons/} 
+ Ontdek meer over fresh
+## [h5] kies de les die bij je past
+## [h2] Lesaanbod
+ Bekijk ons gevarieerde lesaanbod. 
+Voor beginners tot gevorderden en van jong tot oud. Voor ieder wat wils.
+ {/afrodance/} 
+## [h3] Afro
+ {/breakdance/} 
+## [h3] Breakdance
+ {/commercial/} 
+## [h3] Commercial
+ {/hiphop/} 
+## [h3] Hiphop
+ {/kidsdance-2/} 
+## [h3] Kidsdance
+ {/minimoves/} 
+## [h3] Minimoves
+ {/modern-3/} 
+## [h3] Modern
+ {/ouderengym/} 
+## [h3] Ouderengym
+ {/streetdance/} 
+## [h3] Streetdance
+ {/boekingen/} 
+## [h3] Showteams
+## [h5] Join our fresh family
+## [h2] Meld je aan voor een gratis proefles
+ Bij Dansschool Fresh staat dansen met plezier voorop. Van lessen voor de kleinste kids tot volwassen danslessen, alle leeftijden en niveaus kunnen bij ons terecht. Met een goede technische basis en uitdagende choreografieën, kun jij van beginner doorgroeien tot masterclass. Of sluit je aan bij een van onze showteams! 
+ Maak nieuwe vrienden
+ Recreatief of prestatiegericht
+ Voor jong & oud
+ Heb plezier in je hobby
+ Meerdere optredens per jaar
+ Doorgroeien tot docent
+ {/lesrooster/} 
+ Gratis proefles
+ {/tarieven/} 
+ Ontdek onze memberships
+## [h5] Join our fresh family
+## [h2] Meld je aan voor een gratis proefles
+ Bij Dansschool Fresh staat dansen met plezier voorop. Van lessen voor de kleinste kids tot volwassen danslessen, alle leeftijden en niveaus kunnen bij ons terecht. Met een goede technische basis en uitdagende choreografieën, kun jij van beginner doorgroeien tot masterclass. Of sluit je aan bij een van onze showteams! 
+ Maak nieuwe vrienden
+ Recreatief of prestatiegericht
+ Voor jong & oud
+ Heb plezier in je hobby
+ Meerdere optredens per jaar
+ Doorgroeien tot docent
+ {/lesrooster/} 
+ Gratis proefles
+ {/tarieven/} 
+ Ontdek onze memberships
+
+IMG:
+https://dansschoolfresh.com/wp-content/uploads/2025/05/Dansvoorstelling-1141-e1746088117269.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/05/Fresh-9874-scaled-e1746090209754.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/05/Fresh-9426-scaled-e1746091471666.jpg
+https://dansschoolfresh.com/wp-content/uploads/2026/12/commercial-tegel-v2.webp
+https://dansschoolfresh.com/wp-content/uploads/2025/05/Dansvoorstelling-1251-e1746090760156.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/05/Dansvoorstelling-8567.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/07/mini-moves-1280-scaled.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/05/Fresh-4717-1-scaled-e1746092069549.jpg
+https://dansschoolfresh.com/wp-content/uploads/2026/01/Schermafbeelding-2021-07-17-om-07.39.26-pd80low0fy7txstbxapadxlx5orp9hsihyu5jerxyw.webp
+https://dansschoolfresh.com/wp-content/uploads/2025/05/Fresh-0577-scaled-e1746093662872.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/09/500404640_18507085438034404_2187434085424671455_n-e1758896512761.jpg

@@ -1,0 +1,63 @@
+{#content} Ga naar de inhoud
+## [h2] tarieven
+## [h3] Kids membership
+ €26,50
+ / Per maand
+ Alle dagen
+ Alle vestigingen
+ 1 uur per week
+ Kids tot 8 jaar
+ {/lesrooster/} 
+ Proefles
+## [h3] Bronze membership
+ €30,50
+ / Per maand
+ Alle dagen
+ Alle vestigingen
+ 1 uur per week
+ Leerlingen 8 jaar en ouder
+ {/lesrooster/} 
+ Proefles
+## [h3] Silver membership
+ €45,-
+ / Per maand
+ Alle dagen
+ Alle vestigingen
+ 1,5 - 2 uur per week
+ Alle leeftijden
+ {/lesrooster/} 
+ Proefles
+## [h3] Gold membership
+ €51,-
+ / Per maand
+ Alle dagen
+ Alle vestigingen
+ 2,5 - 4 uur per week
+ Alle leeftijden
+ {/lesrooster/} 
+ Proefles
+## [h3] Gold* membership
+ €56,-
+ / Per maand
+ Alle dagen
+ Alle vestigingen
+ 5 uur per week
+ Alle leeftijden
+ {/lesrooster/} 
+ Proefles
+## [h3] Gold ** membership
+ €61,-
+ / Per maand
+ Alle dagen
+ Alle vestigingen
+ 6 uur per week
+ Alle leeftijden
+ {/lesrooster/} 
+ Proefles
+ Dans je meer dan 6 uur per week? Voor elk extra uur bovenop de 6 uur betaal je €5,- per maand extra.
+## [h2] Join the FRESH Family
+ Schrijf je in bij Dansschool Fresh en start morgen al met jouw favoriete les!
+ {/inschrijven/} 
+ Ik wil mij inschrijven
+
+IMG:

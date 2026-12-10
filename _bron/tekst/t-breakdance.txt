@@ -1,0 +1,53 @@
+{#content} Ga naar de inhoud
+## [h1] Breakdance
+## [h2] breakdance lessen
+ Tijdens de breakdance lessen leer je toprocks, footworks, freezes, powermoves, expressie, creativiteit, originaliteit en nog veel meer. De breakdance les is voor zowel jongens als meiden toegankelijk! De lessen worden gegeven door professionele docenten die zelf meedraaien in de Nederlandse breakdance top!
+## [h3] Kenmerken Breakdance
+ Lessen voor 4-7 jaar, 8+ en battle training
+ Mogelijkheid tot meerdere lesdagen per week
+ Van beginners tot masterclass
+ Jongens én meisjes
+ Kosten vanaf €25,50 per maand
+## [h3] Ben jij benieuwd naar breakdance?
+ Bij Dansschool Fresh kun je als beginner de lessen gewoon volgen, er is geen ervaring nodig. Heb je wel al ervaring? Dan kun je instromen in lessen op een hoger niveau. 
+## [h4] Battle's meedoen?
+ We bieden elke week een battle training aan onder leiding van Jasmijn Ras en Gijs van Helvoirt. Heb jij altijd al je battle skills willen upgraden? Meld je dan snel aan voor een proefles!
+## [h3] KLEDINGADVIES LES
+ Binnenschoenen: gympen/sneakers of dergelijke
+ Een joggingbroek, sportlegging of andere losse broek
+ Shirtje/topje naar keuze
+## [h2] Gratis proefles
+ Benieuwd of Breakdance iets voor jou is? Bij Dansschool Fresh kun je altijd een gratis proefles volgen om het zelf te ervaren. Zo ontdek je op een laagdrempelige manier of deze dansstijl bij je past.
+Plan eenvoudig zelf een gratis proefles via de knop hieronder en dans mee met één van onze energieke lessen!
+## [h3] Proefles aanvragen
+ {/lesrooster/?stijl=breakdance} 
+ Plan een proefles
+## [h3] meer informatie? 
+ Hilde Lambers
+ {tel:0031642880820} 
+ +31 (0)6 42 88 08 20
+ {http://hilde@dansschoolfresh.com} 
+ hilde@dansschoolfresh.com
+## [h3] Munttheater
+## [h2] Jaarlijkse theatershow 
+ Elk schooljaar sluiten we bij Dansschool Fresh feestelijk af met een spectaculaire theatershow in het Munttheater in Weert. Hier schitteren onze beginners, gevorderden én wedstrijdteams op het grote podium!
+Tijdens de lessen werk je stap voor stap toe naar jouw moment op het podium. Meedoen is niet verplicht, maar wel een geweldige ervaring die je niet wilt missen!
+ Wat zijn de afspraken rondom deelname aan de shows? 
+ Deelname aan de voorstellingen is uiteraard niet verplicht, maar het is wel erg leuk om het seizoen met je medeleerlingen af te sluiten. 
+Wil je niet meedansen tijdens de show? Geef dit dan minimaal 3 maanden voor de geplande showdatum aan, zodat de docent rekening kan houden met jouw afwezigheid. 
+ Wat moet ik qua kleding regelen voor een voorstelling? 
+ Voor de voorstelling moet je een eigen basis hebben, we vullen dit zo veel mogelijk aan met kostuums uit onze eigen opslag. De basis bestaat uit: witte én zwarte boxer / witte én zwarte spaghetti top. Deze kledingvoorschriften gelden voor leerlingen tot 12 jaar.
+ Worden er foto's/video's gemaakt tijdens lessen en voorstellingen? 
+ Bij Dansschool Fresh leggen we graag onze voorstellingen vast op foto en video. Deze kunnen worden gedeeld op onze social media kanalen en mogelijk op onze website. Als je je inschrijft bij Dansschool Fresh, geef je automatisch toestemming voor het gebruik van deze beelden. 
+## [h2] Join the FRESH Family
+ Schrijf je in bij Dansschool Fresh en start morgen al met jouw favoriete les!
+ {/inschrijven/} 
+ Ik wil mij inschrijven
+
+IMG:
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Fresh-9426-scaled-e1746091471666-r55v39reprby5jp1omugyxamadbv68ilva2ow1x320.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Dansvoorstelling-0886-r561r807d7t1xz5ijcrwhdgphen24n3u6xex8y52ns.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Fresh-9925-scaled-e1746086764613-r55rodd34l3a507qc0djgfry5p35qxm1yzc6ym56m0.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Dansvoorstelling-1251-e1746090760156-r55ukpg5qjx2usnt33yq83xvxetw5ftgbe8gobfzy0.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Dansvoorstelling1-07-9556-e1746110076246-r568l1qoqeboao2s344e2u9ic4zu6y0obnjel3nhdk.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/05/Fresh-9446-scaled-e1746109948976.jpg

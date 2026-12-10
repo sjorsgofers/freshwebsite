@@ -1,0 +1,35 @@
+## [h2] Je lessen wijzigen
+ Ben je al lid bij Fresh en wil je een les erbij of je huidige les omruilen? Vul hieronder je gegevens in, dan regelen wij de rest.
+ De lessen konden niet geladen worden. Ververs de pagina of neem contact met ons op.
+ Website
+ Voornaam leerling *
+ Achternaam leerling *
+ Geboortedatum *
+ We gebruiken je geboortedatum om je huidige inschrijving terug te vinden.
+ Locatie *
+ Lessen laden…
+ Les(sen) *
+ + Nog een les kiezen
+ Wat wil je? *
+ Deze les komt erbij
+ Deze les vervangt mijn huidige les
+ Opmerking (optioneel)
+ Wijziging doorgeven
+ ✓
+## [h3] Bedankt! We hebben je wijziging ontvangen.
+ We verwerken je aanvraag zo snel mogelijk. Zodra dat gedaan is, laten we je het weten!
+ Vragen of hulp nodig?
+ Twijfel je over welke les bij je past? Neem gerust contact op — we helpen je graag verder.
+ Inschrijving & proefles
+ Hilde Lambers
+ {tel:0642880820} +31 (0)6 42 88 08 20
+ {mailto:hilde@dansschoolfresh.com} hilde@dansschoolfresh.com
+ Algemene informatie
+ Sophie Mattens
+ {tel:0638001782} +31 (0)6 38 00 17 82
+ {mailto:sophie@dansschoolfresh.com} sophie@dansschoolfresh.com
+ powered by BuzzFlow
+
+IMG:
+https://dansschoolfresh.com/wp-content/uploads/2026/07/hilde-lambers.jpg
+https://dansschoolfresh.com/wp-content/uploads/2026/07/sophie-mattens-768x768.png

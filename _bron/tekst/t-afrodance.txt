@@ -1,0 +1,55 @@
+{#content} Ga naar de inhoud
+## [h1] Afrodance
+## [h2] AFRODANCE
+ Bij Dansschool Fresh bieden we naast de bekende dansstijlen hiphop en streetdance ook de dansstijl Afrodance aan. Afrodance is een dynamische dansstijl die wordt gedanst op meeslepende, uptempo afrobeats. Het is een energieke en populaire dansstijl waar veel variatie in zit!
+## [h3] KENMERKEN AFRODANCE
+ Lessen voor kinderen, jongeren en volwassenen
+ Zomerse uptempo beats die je veel energie geven
+ Alleen op onze hoofdlocatie in Weert
+ Vaak gecombineerd met hiphop in lessen
+ Kosten vanaf €25,50 per maand
+## [h3] Ben jij benieuwd naar afrodance?
+ Bij Dansschool Fresh kun je als beginner de lessen gewoon volgen. We bieden deze dansstijl aan in de volgende doelgroepen:
+ Van 8 tot 12 jaar
+ Van 12 tot 14 jaar
+ Van 15 tot 18 jaar
+ Van 18 tot 30 jaar
+## [h3] KLEDINGADVIES LES
+ Binnenschoenen: gympen/sneakers of dergelijke
+ Een joggingbroek, sportlegging of andere losse broek
+ Shirtje/topje naar keuze
+## [h2] Gratis proefles
+ Benieuwd of Afrodance iets voor jou is? Bij Dansschool Fresh kun je altijd een gratis proefles volgen om het zelf te ervaren. Zo ontdek je op een laagdrempelige manier of deze dansstijl bij je past.
+Plan eenvoudig zelf een gratis proefles via de knop hieronder en dans mee met één van onze energieke lessen!
+## [h3] Proefles aanvragen
+ {/lesrooster/?stijl=afro} 
+ Plan een proefles
+## [h3] meer informatie? 
+ Hilde Lambers
+ {tel:0031642880820} 
+ +31 (0)6 42 88 08 20
+ {http://hilde@dansschoolfresh.com} 
+ hilde@dansschoolfresh.com
+## [h3] Munttheater
+## [h2] Jaarlijkse theatershow 
+ Elk schooljaar sluiten we bij Dansschool Fresh feestelijk af met een spectaculaire theatershow in het Munttheater in Weert. Hier schitteren onze beginners, gevorderden én wedstrijdteams op het grote podium!
+Tijdens de lessen werk je stap voor stap toe naar jouw moment op het podium. Meedoen is niet verplicht, maar wel een geweldige ervaring die je niet wilt missen!
+ Wat zijn de afspraken rondom deelname aan de shows? 
+ Deelname aan de voorstellingen is uiteraard niet verplicht, maar het is wel erg leuk om het seizoen met je medeleerlingen af te sluiten. 
+Wil je niet meedansen tijdens de show? Geef dit dan minimaal 3 maanden voor de geplande showdatum aan, zodat de docent rekening kan houden met jouw afwezigheid. 
+ Wat moet ik qua kleding regelen voor een voorstelling? 
+ Voor de voorstelling moet je een eigen basis hebben, we vullen dit zo veel mogelijk aan met kostuums uit onze eigen opslag. De basis bestaat uit: witte én zwarte boxer / witte én zwarte spaghetti top. Deze kledingvoorschriften gelden voor leerlingen tot 12 jaar.
+ Worden er foto's/video's gemaakt tijdens lessen en voorstellingen? 
+ Bij Dansschool Fresh leggen we graag onze voorstellingen vast op foto en video. Deze kunnen worden gedeeld op onze social media kanalen en mogelijk op onze website. Als je je inschrijft bij Dansschool Fresh, geef je automatisch toestemming voor het gebruik van deze beelden. 
+## [h2] Join the FRESH Family
+ Schrijf je in bij Dansschool Fresh en start morgen al met jouw favoriete les!
+ {/inschrijven/} 
+ Ik wil mij inschrijven
+
+IMG:
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Dansvoorstelling-1281-e1746104878225-r564tbtlxkj7xl7ulg5n237ij9xws97wzwhi0svvso.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Dansvoorstelling-1304-e1746104902124-r564tydqhle3o8b2xpwopxiksiupwzph3055jfyfnc.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Bantopa-Party-keert-terug-op-zondag-3-juli2-r564w5c6foe6rh4e4o1cjdlaow1jvkexduxxuopd4o.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Anouk-Adinda-Fotografie.-Dansshow-Fresh-3-89-scaled-1-e1759400586396-rclzwqruywnf1cf25k34pmzqesswl89wjvkjz40s6w.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Fresh--scaled-e1759400526150-rclzv6djkui7oqozavpik182roivre20c4ff6icek8.jpg
+https://dansschoolfresh.com/wp-content/uploads/2025/09/Anouk-Adinda-Fotografie.-Dansshow-Fresh-3-7-scaled.jpg

@@ -1,0 +1,26 @@
+DANSSCHOOL FRESH - ONTWERPVOORSTEL v2 (lokale demo, december 2026)
+====================================================================
+
+Dit is een voorstel om te bespreken. Er is NIETS aan dansschoolfresh.com gewijzigd
+en deze map staat nergens online.
+
+BEKIJKEN
+  In de Claude-app: previewserver "fresh-voorstel" (http://localhost:8793).
+  Zonder Claude:    python -m http.server 8793 --directory D:/Claude/fresh-redesign/v2
+  Begin bij voorstel.html (toelichting) of index.html (homepage).
+
+OPBOUW
+  *.html            28 gegenereerde pagina's (niet met de hand aanpassen)
+  css/fresh.css     alle vormgeving
+  js/fresh.js       menu, zoeken, docenten-effect, keuzehulp, tariefkiezer
+  img/, fonts/      lokale kopieen van foto's (van de huidige site) en lettertypes
+  _bron/bouw.py     bouwt alle pagina's:  python _bron/bouw.py
+  _bron/tekst/      momentopname van de teksten van de huidige site (10-12-2026)
+  _bron/rooster.json momentopname van het BuzzFlow-rooster (lesmomenten op stijlpagina's)
+  _bron/beelden.py  zet de foto's uit _bron/foto om naar img/
+
+DEMO-BEPERKINGEN
+  - Formulieren versturen niets (melding "Demo").
+  - rooster.html gebruikt de echte roosterwidget en leest live mee met BuzzFlow,
+    maar een proefles-aanmelding wordt in deze demo tegengehouden en NIET verstuurd.
+  - Terugblikken per show en volledige nieuwsberichten zijn niet omgezet.

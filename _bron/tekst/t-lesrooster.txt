@@ -1,0 +1,96 @@
+{#content} Ga naar de inhoud
+## [h1] Lesrooster Weert
+ Deze week
+ Naar vandaag
+ Filters
+ Filters
+ Alle leeftijden
+ Alle niveaus
+ Alle docenten
+ Wis filters
+ Toon lessen
+Rooster laden…
+ Vakanties & vrije dagen
+ Heb je een vraag?
+ Wil je advies over welke les het beste bij je past, of staat een les (tijdelijk) vol? Neem gerust contact op.
+ Proefles & aanmelden
+ Hilde Lambers
+ {tel:0642880820} +31 (0)6 42 88 08 20
+ {mailto:hilde@dansschoolfresh.com} hilde@dansschoolfresh.com
+ Algemene informatie
+ Sophie Mattens
+ {tel:0638001782} +31 (0)6 38 00 17 82
+ {mailto:sophie@dansschoolfresh.com} sophie@dansschoolfresh.com
+ powered by BuzzFlow
+ ✕
+## [h3] Proefles aanmelden
+ Website
+ Voornaam leerling
+ Achternaam leerling
+ Leeftijd leerling
+ Contactgegevens
+ Telefoonnummer
+ E-mailadres
+ Gegevens ouder / verzorger
+ Naam ouder / verzorger
+ Telefoonnummer ouder / verzorger
+ E-mailadres ouder / verzorger
+ Proefles aanmelden
+ ✓
+## [h3] Aanmelding gelukt!
+ De proefles staat ingepland. We nemen contact op als er iets wijzigt — tot snel in de les!
+## [h2] Dansschool Weert & Stramproy
+ Bij Dansschool Fresh wordt er dansles gegeven van beginners tot masterclass niveau! Je kunt op alle niveaus de gaafste lessen volgen. 
+Onze hoofdlocatie in Weert beschikt over drie ruime dansstudio’s en een enthousiast, professioneel docententeam. Op onze locatie in Stramproy kun je kidsdance, streetdance en breakdance lessen volgen. De docenten hebben ieder een eigen unieke dansstijl waarbij ze focussen op techniek, uitstraling en vooral plezier. 
+ Al meer dan 10 jaar een begrip in Weert en omstreken
+ Voor alle leeftijden en niveaus
+ Showteams, recreatief én topsport
+ {/tarieven/} 
+ Ontdek onze memberships
+## [h2] onze danslessen
+## [h3] Ontdek ons lesaanbod
+## [h3] fresh
+ {/afrodance/} 
+ Afrodance
+ {/breakdance/} 
+ Breakdance
+ {/hiphop/} 
+ Hiphop
+ {/kidsdance-2/} 
+ Kidsdance
+ {/minimoves/} 
+ Minimoves
+ {/modern-3/} 
+ Modern
+ {/ouderengym/} 
+ Ouderengym
+ {/streetdance/} 
+ Streetdance
+## [h2] Dansschool Fresh
+## [h3] Hoofdlocatie
+ Houtstraat 17
+6001 SJ Weert
+ {mailto:sophie@dansschoolfresh.com} sophie@dansschoolfresh.com
+ {tel:0638001782} 06 38 00 17 82
+ {/inschrijven/} 
+ direct inschrijven
+## [h2] Dansschool Fresh
+## [h3] Locatie Stramproy
+ Amentstraat 17B
+6039 RA Stramproy
+ {mailto:sophie@dansschoolfresh.com} sophie@dansschoolfresh.com
+ {tel:0638001782} 06 38 00 17 82
+ {/inschrijven/} 
+ direct inschrijven
+
+IMG:
+https://dansschoolfresh.com/wp-content/uploads/2026/12/docent-hilde-lambers-borst-schaduw.webp
+https://dansschoolfresh.com/wp-content/uploads/2026/12/docent-hilde-lambers-borst.webp
+https://dansschoolfresh.com/wp-content/uploads/2026/12/docent-sophie-mattens-borst-schaduw.webp
+https://dansschoolfresh.com/wp-content/uploads/2026/12/docent-sophie-mattens-borst.webp
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Dansvoorstelling-0725-r860de9ucrlwsyocwzsgo8w8vaem5r79sz1kjxi6b4.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Fresh-0063-scaled-r564h4v2xi7m5peo1f0djwic8codwvgfaxl9cseels.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Dansvoorstelling-8567-r561r8y57m7n3llcmls1e3r96t5bbluq6ftx6fjckw.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Fresh-4717-1-scaled-e1746092069549-r55vivuzw92pudhrr4evq7zcmt090i58zxykbq7bsg.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Dansvoorstelling1-07-9605-r561r2d9vrymubuwp0xnenf1141qtq4ltj9itht3sg.jpg
+https://dansschoolfresh.com/wp-content/uploads/elementor/thumbs/Modern-r561qzjrb9urvhz05hprp64n8yfn6mtet5b2dnxab4.jpg
