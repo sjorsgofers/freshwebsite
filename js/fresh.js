@@ -161,7 +161,7 @@
       $('.fdp-bio', pop).innerHTML = $('.fd-bio', k).innerHTML;
       var knop = $('.knop', pop);
       knop.textContent = 'Plan een proefles bij ' + voornaam;
-      knop.href = (k.getAttribute('data-basis') || '') + 'rooster.html?docent=' + encodeURIComponent(voornaam.toLowerCase());
+      knop.href = (k.getAttribute('data-basis') || '') + 'proefles.html?docent=' + encodeURIComponent(voornaam.toLowerCase());
       $('.fdp-tel', pop).textContent = (i + 1) + ' / ' + metBio.length;
       pop.classList.remove('fdp-open'); void pop.offsetWidth; pop.classList.add('fdp-open');
     }

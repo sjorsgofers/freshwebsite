@@ -560,12 +560,11 @@ li.is-open > .uitklap{opacity:1;visibility:visible;transform:none;transition-del
   .js .stijlrij.is-veeg .toon{opacity:1;transform:none;transition:none}
   .stijlrij{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .stijl .plaat{transform:none}
-  .teamstrook{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 4px}
-  .teamstrook .docent .fd-podium{margin:0 6px}
-  .teamstrook .fd-naam{font-size:18px}
-  .teamstrook .fd-functie{font-size:13px}
-  .teamstrook .fd-label{padding:6px 10px 8px}
-  .teamlink{padding:14px}
+  .teamstrook{display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;margin:0 calc(var(--rand) * -1);padding:20px var(--rand) 18px;scrollbar-width:none}
+  .teamstrook::-webkit-scrollbar{display:none}
+  .teamstrook .docent{flex:0 0 60%;scroll-snap-align:center}
+  .js .teamstrook .toon{opacity:1;transform:none;transition:none}
+  .teamstrook .teamlink{flex:0 0 52%;scroll-snap-align:center;aspect-ratio:4/5;grid-column:auto;flex-direction:column;justify-content:flex-end;align-items:flex-start;margin:0 14px 0 8px;padding:16px}
   .docenten,.docenten.is-vier,.docenten.is-vijf{grid-template-columns:minmax(0,1fr);max-width:360px}
   .docent{margin-bottom:34px}
   .docent .fd-podium{margin:0 22px}

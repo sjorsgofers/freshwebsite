@@ -140,16 +140,20 @@ def tape(zwart=False, woorden=TAPE):
     return '<div class="tape%s" aria-hidden="true"><div class="tape-baan">%s%s</div></div>' % (' is-zwart' if zwart else '', rij, rij)
 
 
+FOCUS = {'commercial': '19% 50%'}
+
+
 def stijltegel(s, kaal=False):
     sleutel, bron, naam, van, tot, onder = s
     ls = lessen_van(naam)
     locs = sorted(set(l['locatie'] for l in ls)) or ['Weert']
+    focus = ' style="object-position:%s"' % FOCUS[sleutel] if sleutel in FOCUS else ''
     if kaal:
-        return '<a class="stijl toon" href="les-%s.html"><img src="img/%s.webp" alt="" loading="lazy"><span class="stijl-tekst"><b>%s</b></span></a>' % (sleutel, sleutel, e(naam))
+        return '<a class="stijl toon" href="les-%s.html"><img src="img/%s.webp" alt="" loading="lazy"%s><span class="stijl-tekst"><b>%s</b></span></a>' % (sleutel, sleutel, focus, e(naam))
     return ('<a class="stijl toon" href="les-%s.html" data-href="les-%s.html" data-van="%s" data-tot="%s" data-naam="%s">'
-            '<img src="img/%s.webp" alt="" loading="lazy"><span class="plaat">%s</span>'
+            '<img src="img/%s.webp" alt="" loading="lazy"%s><span class="plaat">%s</span>'
             '<span class="stijl-tekst"><b>%s</b><small>%s · %s</small></span></a>') % (
-        sleutel, sleutel, van, tot, e(naam), sleutel, e(leeftijd_tekst(van, tot)), e(naam), e(onder), ' & '.join(locs))
+        sleutel, sleutel, van, tot, e(naam), sleutel, focus, e(leeftijd_tekst(van, tot)), e(naam), e(onder), ' & '.join(locs))
 
 
 SHOWTEAMS = ('<a class="stijl toon" href="events.html"><img src="img/showteams.webp" alt="" loading="lazy"><span class="plaat">Op auditie</span>'
@@ -184,7 +188,7 @@ def kop_html(actief):
   <ul class="hoofdmenu">%s</ul>
   <div class="kopacties">
     <button class="icoonknop" data-open="zoek" aria-label="Zoeken">%s</button>
-    <a class="knop" href="rooster.html">Gratis proefles</a>
+    <a class="knop" href="proefles.html">Gratis proefles</a>
     <button class="icoonknop menuknop" data-open="menu" aria-label="Menu openen">%s</button>
   </div>
 </div></header>
@@ -201,13 +205,13 @@ def kop_html(actief):
     <li><a href="events.html">Boekingen</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
-  <div class="mm-voet donker"><a class="knop" href="rooster.html">Plan een gratis proefles</a><p>Houtstraat 17, Weert · <a href="tel:0638001782">06 38 00 17 82</a></p></div>
+  <div class="mm-voet donker"><a class="knop" href="proefles.html">Plan een gratis proefles</a><p>Houtstraat 17, Weert · <a href="tel:0638001782">06 38 00 17 82</a></p></div>
 </div>
 
 <nav class="onderbalk" aria-label="Snel naar">
   <a href="lessen.html"%s>%s Lessen</a>
   <a href="rooster.html"%s>%s Rooster</a>
-  <a class="proef" href="rooster.html">%s Proefles</a>
+  <a class="proef" href="proefles.html">%s Proefles</a>
   <a href="tarieven.html"%s>%s Tarieven</a>
   <button data-open="menu">%s Menu</button>
 </nav>''' % (items, ICOON['zoek'], ICOON['menu'], mm_stijlen,
@@ -220,7 +224,7 @@ ZOEK_HTML = '''<div class="zoek" role="dialog" aria-label="Zoeken"><button class
   <p class="oogje">Waar ben je naar op zoek?</p>
   <label class="zoekveld">%s<span class="sr">Zoekterm</span><input type="search" placeholder="Bijv. opzeggen, hiphop, parkeren" autocomplete="off"></label>
   <div class="zoek-snel"><h3>Vaak gezocht</h3><div class="snel">
-    <a href="rooster.html">Gratis proefles plannen</a><a href="rooster.html">Lesrooster</a><a href="tarieven.html">Wat kost het?</a><a href="inschrijven.html">Inschrijven</a>
+    <a href="proefles.html">Gratis proefles plannen</a><a href="rooster.html">Lesrooster</a><a href="tarieven.html">Wat kost het?</a><a href="inschrijven.html">Inschrijven</a>
     <a href="wijzigen.html">Les erbij of omruilen</a><a href="uitschrijven.html">Opzeggen</a><a href="leden.html#vakanties">Vakanties</a><a href="workshops.html#kinderfeestjes">Kinderfeestje</a><a href="contact.html">Contact</a>
   </div></div>
   <div class="zoekres" aria-live="polite"></div>
@@ -231,7 +235,7 @@ VOET = '''<footer class="voet"><div class="binnen">
     <div><a class="merk" href="index.html"><img src="img/logo.webp" alt="Dansschool Fresh" width="72" height="72"></a>
       <address>Hoofdlocatie: Houtstraat 17<br>6001 SJ Weert<br><a href="mailto:sophie@dansschoolfresh.com">sophie@dansschoolfresh.com</a><br><a href="tel:0638001782">+316 38 00 17 82</a></address>
       <div class="social"><a href="https://instagram.com/dansschoolfresh" rel="noopener">Instagram</a><a href="https://www.facebook.com/DansschoolFresh/" rel="noopener">Facebook</a><a href="https://www.youtube.com/channel/UC2nQHK4a7PYqG-UHoIpUraQ" rel="noopener">YouTube</a></div></div>
-    <div><h4>Dansen</h4><ul><li><a href="lessen.html">Lesaanbod</a></li><li><a href="rooster.html">Lesrooster</a></li><li><a href="tarieven.html">Tarieven</a></li><li><a href="rooster.html">Gratis proefles</a></li><li><a href="inschrijven.html">Inschrijven</a></li></ul></div>
+    <div><h4>Dansen</h4><ul><li><a href="lessen.html">Lesaanbod</a></li><li><a href="rooster.html">Lesrooster</a></li><li><a href="tarieven.html">Tarieven</a></li><li><a href="proefles.html">Gratis proefles</a></li><li><a href="inschrijven.html">Inschrijven</a></li></ul></div>
     <div><h4>Fresh</h4><ul><li><a href="over.html">Over Fresh</a></li><li><a href="over.html#team">Team</a></li><li><a href="shows.html">Shows</a></li><li><a href="nieuws.html">Nieuws</a></li><li><a href="over.html#vacatures">Vacatures</a></li></ul></div>
     <div><h4>Workshops & boekingen</h4><ul><li><a href="workshops.html">Workshops</a></li><li><a href="workshops.html#kinderfeestjes">Kinderfeestjes</a></li><li><a href="events.html">Boekingen</a></li><li><a href="over.html#locaties">Locaties</a></li><li><a href="contact.html">Contact</a></li></ul></div>
     <div><h4>Ik ben al lid</h4><ul><li><a href="leden.html">Alles voor leden</a></li><li><a href="wijzigen.html">Les wijzigen</a></li><li><a href="uitschrijven.html">Uitschrijven</a></li><li><a href="faq.html">Veelgestelde vragen</a></li><li><a href="voorwaarden.html">Algemene voorwaarden</a></li></ul></div>
@@ -286,7 +290,7 @@ def paginakop(kruimels, titel_html, lead='', beeld='', knoppen='', feiten='', wo
 
 
 def slot(titel='Join the <span class="lijnkop">Fresh</span> Family', tekst='Schrijf je in bij Dansschool Fresh en start morgen al met jouw favoriete les!',
-         knoppen='<a class="knop" href="inschrijven.html">Ik wil mij inschrijven <span class="pijl">→</span></a><a class="knop is-wit" href="rooster.html">Eerst een gratis proefles</a>'):
+         knoppen='<a class="knop" href="inschrijven.html">Ik wil mij inschrijven <span class="pijl">→</span></a><a class="knop is-wit" href="proefles.html">Eerst een gratis proefles</a>'):
     return '''<section class="slot"><div class="binnen"><div><h2 class="kop kop-l">%s</h2><p>%s</p></div><div class="knoppen">%s</div></div>
 <span class="hero-woord kop" aria-hidden="true">Fresh</span></section>''' % (titel, tekst, knoppen)
 
@@ -388,7 +392,7 @@ def bouw_home():
   <div class="blok toon v1"><span class="label">Join our Fresh Family</span><h2 class="kop kop-m">Meld je aan voor een gratis proefles</h2>
     <div class="tekst"><p>%s</p></div>
     %s
-    <div class="knoppen"><a class="knop" href="rooster.html">Gratis proefles <span class="pijl">→</span></a><a class="knop is-lijn" href="tarieven.html">Ontdek onze memberships</a></div></div>
+    <div class="knoppen"><a class="knop" href="proefles.html">Gratis proefles <span class="pijl">→</span></a><a class="knop is-lijn" href="tarieven.html">Ontdek onze memberships</a></div></div>
 </div></section>
 
 %s
@@ -478,7 +482,7 @@ def bouw_stijl(s):
   <div class="docenten%s">%s</div>
 </div></section>''' % (e(naam), ' is-vijf' if len(docs) >= 5 else ' is-vier' if len(docs) == 4 else '', ''.join(docentkaart(*d) for d in docs))
     inhoud = paginakop([('Lessen', 'lessen.html'), naam], e(naam), e(onder), beeld=sleutel, feiten=feiten,
-                       knoppen='<a class="knop" href="rooster.html?stijl=%s">Plan een proefles <span class="pijl">→</span></a><a class="knop is-lijn" href="#momenten">Lesmomenten</a>' % sleutel,
+                       knoppen='<a class="knop" href="proefles.html?stijl=%s">Plan een proefles <span class="pijl">→</span></a><a class="knop is-lijn" href="#momenten">Lesmomenten</a>' % sleutel,
                        woord=e(naam)) + '''
 <section class="vlak"><div class="binnen twee is-boven breedsmal">
   <div class="blok toon"><span class="label">%s</span><h2 class="kop kop-m">%s</h2><div class="tekst lead">%s</div>
@@ -498,7 +502,7 @@ def bouw_stijl(s):
 %s
 <section class="vlak"><div class="binnen twee">
   <div class="blok toon"><span class="label">Gratis proefles</span><h2 class="kop kop-m">Kom een keer meedoen</h2><div class="tekst">%s</div>
-    <div class="knoppen"><a class="knop" href="rooster.html?stijl=%s">Plan een proefles <span class="pijl">→</span></a></div></div>
+    <div class="knoppen"><a class="knop" href="proefles.html?stijl=%s">Plan een proefles <span class="pijl">→</span></a></div></div>
   <div class="toon v1"><p class="oogje" style="margin-bottom:12px">Meer informatie?</p>%s</div>
 </div></section>
 %s
@@ -526,13 +530,17 @@ def bouw_rooster():
 </script>'''
     a = '<h1 class="fr-title">Lesrooster <span id="fr-titel-loc">Weert</span></h1>'
     assert w.count(a) == 1
-    w = w.replace(a, '<div>' + a + '<p class="fr-sub">Kies een dag en plan direct je gratis proefles.</p></div>')
-    inhoud = '''<div class="rooster-om"><div class="binnen"><div class="roostervel">
+    for bestand, kop, titel, oms, zoek in (
+            ('rooster.html', 'Lesrooster', 'Lesrooster', 'Het actuele lesrooster van Weert en Stramproy, met gratis proefles.',
+             ('Lesrooster', 'rooster tijden wanneer lestijden wachtlijst vol weert stramproy')),
+            ('proefles.html', 'Proefles', 'Gratis proefles', 'Plan een gratis proefles bij Dansschool Fresh in Weert of Stramproy.',
+             ('Gratis proefles', 'proefles proberen proefles aanvragen plannen gratis eerste les kennismaken'))):
+        w2 = w.replace(a, '<div>' + a.replace('Lesrooster', kop) + '<p class="fr-sub">Kies een dag en plan direct je gratis proefles.</p></div>')
+        inhoud = '''<div class="rooster-om"><div class="binnen"><div class="roostervel">
 %s
 %s
-</div></div></div>''' % (wacht, w)
-    pagina('rooster.html', 'Lesrooster', inhoud, 'rooster.html', 'Het actuele lesrooster van Weert en Stramproy, met gratis proefles.',
-           zoek=('Lesrooster en gratis proefles', 'rooster tijden wanneer proefles proefles aanvragen wachtlijst vol weert stramproy'))
+</div></div></div>''' % (wacht, w2)
+        pagina(bestand, titel, inhoud, bestand, oms, zoek=zoek)
 
 
 # ================================================================== TARIEVEN
@@ -547,7 +555,7 @@ def bouw_tarieven():
         punten = [r for r in p['r'][2:6]]
         kaarten += ('<article class="tarief toon" data-min="%s" data-max="%s" data-prijs="%s"%s><span class="label jouw">Jouw membership</span>'
                     '<h3>%s</h3><p class="uur">%s</p><p class="prijs">%s<small>per maand</small></p>%s'
-                    '<a class="knop is-klein" href="rooster.html">Proefles <span class="pijl">→</span></a></article>') % (
+                    '<a class="knop is-klein" href="proefles.html">Proefles <span class="pijl">→</span></a></article>') % (
             mn, mx, e(prijs), ' data-kids' if kids else '', e(naam), e(punten[2]), e(prijs), lijst([punten[3], punten[0], punten[1]], ''))
     extra = [r for r in plannen[-1]['r'] if r.startswith('Dans je meer')]
     uren = ''.join('<button class="chip" data-uren="%s">%s uur</button>' % (u, str(u).replace('.', ',')) for u in (1, 1.5, 2, 2.5, 3, 4, 5, 6, 7))
@@ -572,7 +580,7 @@ def bouw_tarieven():
     <li class="toon v1"><b>Schrijf je in</b><p>Bevalt het? Vul het inschrijfformulier in en kies je les(sen) en membership.</p></li>
     <li class="toon v2"><b>Dans mee</b><p>Je betaalt per maand via automatische incasso en werkt met je groep toe naar de shows.</p></li>
   </ol>
-  <div class="knoppen" style="margin-top:40px"><a class="knop" href="rooster.html">Gratis proefles <span class="pijl">→</span></a><a class="knop is-lijn" href="inschrijven.html">Direct inschrijven</a></div>
+  <div class="knoppen" style="margin-top:40px"><a class="knop" href="proefles.html">Gratis proefles <span class="pijl">→</span></a><a class="knop is-lijn" href="inschrijven.html">Direct inschrijven</a></div>
 </div></section>
 
 <section class="vlak papier"><div class="binnen twee is-boven smalbreed">
@@ -624,7 +632,7 @@ def bouw_shows():
   </div>
 </div></section>
 %s''' % (lijst_html, soorten, slot('Ook meedansen <span class="lijnkop">op het podium?</span>', e(' '.join(mee['r'][1:2]) or 'Schrijf je in bij Dansschool Fresh en dans volgend jaar ook mee!'),
-                                    '<a class="knop" href="rooster.html">Gratis proefles <span class="pijl">→</span></a><a class="knop is-wit" href="inschrijven.html">Inschrijven</a>'))
+                                    '<a class="knop" href="proefles.html">Gratis proefles <span class="pijl">→</span></a><a class="knop is-wit" href="inschrijven.html">Inschrijven</a>'))
     pagina('shows.html', 'Shows', inhoud, 'shows.html', 'Eindshow, kerstshow en masterclass van Dansschool Fresh in het Munttheater.',
            zoek=('Shows', 'show voorstelling eindshow kerstshow masterclass munttheater optreden kaarten tickets'))
 
@@ -674,7 +682,7 @@ def bouw_over():
     inhoud = paginakop(['Over Fresh'], 'Welkom bij <span class="lijnkop">Dansschool Fresh</span>', e(welkom['r'][0]), beeld='duo-podium', woord='Family') + '''
 <section class="vlak is-krap"><div class="binnen twee breedsmal">
   <div class="blok toon"><span class="label">Sinds 2012</span><h2 class="kop kop-m">De groei van Dansschool Fresh</h2><div class="tekst">%s</div>
-    <div class="knoppen"><a class="knop" href="rooster.html">Gratis proefles <span class="pijl">→</span></a></div></div>
+    <div class="knoppen"><a class="knop" href="proefles.html">Gratis proefles <span class="pijl">→</span></a></div></div>
   <figure class="kader is-zwart kantel-r toon v1" style="aspect-ratio:1/1;max-width:440px;width:100%%;justify-self:center"><img src="img/opening.webp" alt="Opening van de nieuwe locatie aan de Houtstraat" loading="lazy"></figure>
 </div></section>
 
@@ -826,7 +834,7 @@ def bouw_leden():
     inhoud = paginakop([('Tarieven', 'tarieven.html'), 'Inschrijven'], 'Join the <span class="lijnkop">Fresh Family</span>', e(welkom['r'][0]), woord='Welkom') + '''
 <section class="vlak is-krap papier"><div class="binnen twee is-boven breedsmal">
   <div class="kaart is-schaduw">%s</div>
-  <aside style="display:grid;gap:18px"><div class="kaart is-zwart"><h3 class="kop kop-s">Eerst proberen?</h3><p>Nieuwe leerlingen hebben recht op één gratis proefles.</p><div class="knoppen" style="margin-top:16px"><a class="knop is-klein" href="rooster.html">Plan een proefles <span class="pijl">→</span></a></div></div>%s
+  <aside style="display:grid;gap:18px"><div class="kaart is-zwart"><h3 class="kop kop-s">Eerst proberen?</h3><p>Nieuwe leerlingen hebben recht op één gratis proefles.</p><div class="knoppen" style="margin-top:16px"><a class="knop is-klein" href="proefles.html">Plan een proefles <span class="pijl">→</span></a></div></div>%s
     <p class="klein">De lessen worden (deels) vergoed via Stichting Leergeld / Jeugdfonds Sport & Cultuur? Geef dit aan op het formulier.</p></aside>
 </div></section>''' % (formulier([('h', 'Gegevens leerling'), ('Voornaam *', 'text'), ('Achternaam *', 'text'), ('Geboortedatum *', 'date'), ('Telefoonnummer *', 'tel'),
                                  ('E-mailadres *', 'email'), ('Adres (straat + huisnummer) *', 'text'), ('Postcode *', 'text'),
@@ -945,7 +953,7 @@ def bouw_voorstel():
          'Elke stijlpagina toont de lesmomenten uit het rooster, de docenten, kenmerken en kledingadvies bij elkaar. Tarieven heeft een rekenhulp op aantal uren. De pagina Lessen filtert op leeftijd.'),
     ]
     paginas = [('index.html', 'Home', 'Opening, wegwijzer, lesaanbod, team'), ('lessen.html', 'Lessen', 'Overzicht met keuzehulp op leeftijd'),
-               ('les-hiphop.html', 'Stijlpagina', 'Voorbeeld: Hiphop (alle 9 zijn gebouwd)'), ('rooster.html', 'Rooster', 'De bestaande widget, ongewijzigd'),
+               ('les-hiphop.html', 'Stijlpagina', 'Voorbeeld: Hiphop (alle 9 zijn gebouwd)'), ('rooster.html', 'Rooster', 'De bestaande widget, ongewijzigd'), ('proefles.html', 'Proefles', 'Zelfde widget, met de titel Proefles'),
                ('tarieven.html', 'Tarieven', 'Met rekenhulp en uitleg'), ('over.html#team', 'Team', 'Docenten, op de pagina Over Fresh'),
                ('shows.html', 'Shows', 'Agenda en terugblik'), ('kerstshow.html', 'Kerstshow 2026', 'Praktische showpagina'),
                ('workshops.html', 'Workshops', 'Kinderfeestjes, scholen, bruiloft'), ('events.html', 'Boekingen', 'Fresh boeken voor een event'),
