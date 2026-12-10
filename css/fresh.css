@@ -199,7 +199,7 @@ li.is-open > .uitklap{opacity:1;visibility:visible;transform:none;transition-del
 .hero-beeld .kader.een{position:absolute;inset:0 0 9% 12%}
 .hero-beeld .kader.twee{position:absolute;left:0;bottom:0;width:46%;aspect-ratio:1/1}
 .hero-beeld .sticker{right:-6px;top:7%;transform:rotate(5deg)}
-.hero.heeft-video{padding:var(--kopbalk) 0 clamp(30px,3vw,48px);background:var(--z)}
+.hero.heeft-video{padding:var(--kopbalk) 0 clamp(30px,3vw,48px);background:linear-gradient(180deg,rgba(59,145,197,0) 72%,rgba(59,145,197,.2) 100%),var(--z)}
 .hero.heeft-video .binnen{display:block;position:relative;z-index:2;margin-top:clamp(-270px,-17vw,-90px)}
 .hero-media{position:relative;z-index:0;width:100%;aspect-ratio:1920/812;max-height:max(300px,calc(76vh - var(--kopbalk) - 110px));-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 13%,#000 68%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 13%,#000 68%,transparent 100%)}
 .hero-media img,.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

@@ -242,6 +242,9 @@ VOET = '''<footer class="voet"><div class="binnen">
 </div></footer>'''
 
 
+VANAF = ['']
+
+
 def pagina(bestand, titel, inhoud, actief='', omschrijving='', extra_kop='', zoek=None):
     if zoek is not False:
         ZOEK.append({'s': 'Pagina', 't': zoek[0] if zoek else titel, 'u': bestand, 'k': zoek[1] if zoek else '', 'o': omschrijving})
@@ -271,6 +274,9 @@ def pagina(bestand, titel, inhoud, actief='', omschrijving='', extra_kop='', zoe
 </body>
 </html>
 ''' % (e(titel), e(omschrijving), extra_kop, kop_html(actief), ZOEK_HTML, inhoud, VOET)
+    # De teksten van de huidige site noemen nog de oude prijzen; de tarievenpagina is leidend.
+    # Kids (€26,50) geldt tot 8 jaar; voor stijlen die pas vanaf 8 jaar of ouder beginnen is Bronze (€30,50) het laagste tarief.
+    doc = doc.replace('vanaf €25,50', 'vanaf ' + (VANAF[0] or '€26,50')).replace('vanaf €29,50', 'vanaf €30,50')
     open(os.path.join(UIT, bestand), 'w', encoding='utf-8', newline='\n').write(doc)
 
 
@@ -362,6 +368,8 @@ def bouw_home():
   <button class="hero-pauze" aria-pressed="false" hidden>Pauzeer video</button>
 </section>
 
+<div class="melding"><div class="binnen"><span>Dansschool Fresh is verhuisd: kom langs op Houtstraat 17 in Weert!</span><a href="https://maps.app.goo.gl/K6tDf6ENced4HaoF8" rel="noopener">Route bekijken →</a></div></div>
+
 <section class="vlak"><div class="binnen twee">
   <div class="blok toon"><span class="label">Fresh Family</span><h2 class="kop kop-m">%s</h2><div class="tekst">%s</div>
     <div class="knoppen"><a class="pijllink" href="over.html">Ontdek meer over Fresh →</a></div></div>
@@ -408,7 +416,7 @@ def bouw_home():
   </div>
 </div></section>
 
-%s''' % (e(intro['t'] or 'Dé urban dansschool in Weert en omstreken'), alineas(intro['r'][:2]), tape(woorden=VERHUISD, link='https://maps.app.goo.gl/K6tDf6ENced4HaoF8'),
+%s''' % (e(intro['t'] or 'Dé urban dansschool in Weert en omstreken'), alineas(intro['r'][:2]), tape(),
          ''.join(stijltegel(s, True) for s in STIJLEN) + SHOWTEAMS_KAAL, chips, team, e(tekst_proef), lijst(punten, 'vinklijst twee-kol'), tape(True), slot())
     pagina('index.html', 'Dé dansschool van Weert en omgeving', inhoud, '', 'Urban dansschool in Weert en Stramproy. Bekijk het lesaanbod en plan een gratis proefles.',
            zoek=('Home', 'start begin'))
@@ -446,6 +454,7 @@ def bouw_lessen():
 
 def bouw_stijl(s):
     sleutel, bron, naam, van, tot, onder = s
+    VANAF[0] = '€26,50' if van < 8 else '€30,50'
     secs = lees(bron)
     eerste = [x for x in secs if x['n'] == 2][0]
     kenm = vind(secs, 'kenmerken')
@@ -980,7 +989,7 @@ def bouw_voorstel():
         ''.join('<a href="%s"><b>%s</b><span>%s</span></a>' % (u, e(t), e(o)) for u, t, o in paginas),
         lijst(['Logo, Fresh-blauw, zwart en wit', 'De look van de docenten (spuitschaduw, label, popup)', 'Het lesrooster met BuzzFlow-koppeling en proeflesformulier',
                'De teksten en informatie van de huidige site', 'De formulieren voor inschrijven, wijzigen en uitschrijven (zelfde velden)']),
-        lijst(['Stijlpagina’s noemen “vanaf €25,50”, de tarievenpagina begint bij €26,50: welke klopt?', 'De foto bij Ouderengym is maar 300 pixels breed; een grotere foto is nodig.',
+        lijst(['De foto bij Ouderengym is maar 300 pixels breed; een grotere foto is nodig.',
                'De terugblikken per show en de nieuwsberichten zijn nog niet omgezet.', 'Showteams, Bonte avond en RE FRESH: wel of niet tonen in het openbare rooster?',
                'Het logo is nu alleen klein beschikbaar; voor scherpe weergave is het origineel nodig.']))
     pagina('voorstel.html', 'Ontwerpvoorstel', inhoud, '', 'Toelichting bij het ontwerpvoorstel.', zoek=False)
@@ -990,6 +999,6 @@ def bouw_voorstel():
 if __name__ == '__main__':
     bouw_home(); bouw_lessen()
     for s in STIJLEN: bouw_stijl(s)
-    bouw_rooster(); bouw_tarieven(); bouw_shows(); bouw_over(); bouw_boekons(); bouw_leden(); bouw_contact(); bouw_voorstel()
+    VANAF[0] = ''; bouw_rooster(); bouw_tarieven(); bouw_shows(); bouw_over(); bouw_boekons(); bouw_leden(); bouw_contact(); bouw_voorstel()
     open(os.path.join(UIT, 'js', 'zoekindex.js'), 'w', encoding='utf-8', newline='\n').write('window.FRESH_ZOEK=' + json.dumps(ZOEK, ensure_ascii=False) + ';\n')
     print(len([f for f in os.listdir(UIT) if f.endswith('.html')]), 'pagina\'s,', len(ZOEK), 'zoekitems')
