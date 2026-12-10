@@ -129,7 +129,7 @@ ICOON = {
     'euro': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M18 6.5A7 7 0 1 0 18 17.5M4 10h9M4 14h9"/></svg>',
 }
 
-MENU = [('over.html', 'Over Fresh'), ('lessen.html', 'Lessen'), ('rooster.html', 'Rooster'), ('LID', 'Lidmaatschap'),
+MENU = [('over.html', 'Over Fresh'), ('lessen.html', 'Lesaanbod'), ('rooster.html', 'Rooster'), ('LID', 'Lidmaatschap'),
         ('shows.html', 'Shows'), ('workshops.html', 'Workshops'), ('events.html', 'Boekingen')]
 TAPE = ['Join the Fresh Family', 'Gratis proefles', 'Weert & Stramproy', 'Van peuter tot 50-plus', 'Recreatief of prestatiegericht']
 ZOEK = []  # wordt gevuld tijdens het bouwen
@@ -163,9 +163,9 @@ def kop_html(actief):
     items = ''
     for url, naam in MENU:
         if url == 'lessen.html':
-            stijlen = ''.join('<a href="les-%s.html">%s</a>' % (s[0], e(s[2])) for s in STIJLEN)
+            stijlen = ''.join('<a href="les-%s.html">%s</a>' % (s[0], e(s[2])) for s in sorted(STIJLEN, key=lambda s: s[2].lower()))
             leeft = ''.join('<a href="lessen.html?leeftijd=%s">%s · %s</a>' % (l[0], e(l[1]), e(l[4])) for l in LEEFTIJDEN)
-            items += ('<li class="heeft-uitklap"><button aria-expanded="false" class="%s">Lessen <span class="hoek"></span></button>'
+            items += ('<li class="heeft-uitklap"><button aria-expanded="false" class="%s">Lesaanbod <span class="hoek"></span></button>'
                       '<div class="uitklap"><div class="binnen"><div><h3>Per stijl</h3><div class="stijlen">%s</div></div>'
                       '<div class="rij"><h3>Per leeftijd</h3>%s</div>'
                       '<div class="tip"><h3>Weet je het nog niet?</h3><p>Kies je leeftijd en zie welke lessen bij je passen. Of kom gewoon een keer gratis meedoen.</p>'
@@ -178,7 +178,7 @@ def kop_html(actief):
                       '</div></div></div></div></li>') % ('is-actief' if actief == 'tarieven.html' else '')
         else:
             items += '<li><a href="%s"%s>%s</a></li>' % (url, ' class="is-actief"' if actief == url else '', naam)
-    mm_stijlen = ''.join('<a href="les-%s.html">%s</a>' % (s[0], e(s[2])) for s in STIJLEN)
+    mm_stijlen = ''.join('<a href="les-%s.html">%s</a>' % (s[0], e(s[2])) for s in sorted(STIJLEN, key=lambda s: s[2].lower()))
     return '''<header class="kopbalk"><div class="binnen">
   <a class="merk" href="index.html" aria-label="Dansschool Fresh, naar home"><img src="img/logo.webp" alt="Dansschool Fresh" width="58" height="58"></a>
   <ul class="hoofdmenu">%s</ul>
@@ -193,7 +193,7 @@ def kop_html(actief):
   <div class="mm-kop"><a class="merk" href="index.html"><img src="img/logo.webp" alt="Dansschool Fresh" width="46" height="46"></a><button class="kruis is-licht" data-sluit="menu" aria-label="Menu sluiten"></button></div>
   <ul class="mm-lijst">
     <li><details><summary>Over Fresh</summary><div class="mm-sub"><a href="over.html">Ons verhaal</a><a href="over.html#team">Team</a><a href="over.html#locaties">Locaties</a><a href="nieuws.html">Nieuws</a><a href="over.html#vacatures">Vacatures</a></div></details></li>
-    <li><details><summary>Lessen</summary><div class="mm-sub"><a class="breed" href="lessen.html">Alle lessen en keuzehulp →</a>%s</div></details></li>
+    <li><details><summary>Lesaanbod</summary><div class="mm-sub"><a class="breed" href="lessen.html">Alle lessen en keuzehulp →</a>%s</div></details></li>
     <li><a href="rooster.html">Rooster</a></li>
     <li><details><summary>Lidmaatschap</summary><div class="mm-sub"><a href="tarieven.html">Tarieven</a><a href="inschrijven.html">Inschrijven</a><a href="uitschrijven.html">Uitschrijven</a><a href="wijzigen.html">Les wijzigen</a><a href="leden.html">Alles voor leden</a><a href="faq.html">Veelgestelde vragen</a></div></details></li>
     <li><a href="shows.html">Shows</a></li>
@@ -924,7 +924,7 @@ def bouw_voorstel():
            ('Lesaanbod', ['Afrodance', 'Breakdance', 'Commercial', 'Hiphop', 'Kidsdance', 'Minimoves', 'Modern', 'Ouderengym', 'Streetdance']),
            ('Lesrooster', []), ('Shows', []), ('Workshops', ['Kinderfeestjes', 'Schoolworkshops', 'Huwelijksdans', 'Vrijgezellenfeest']),
            ('Boekingen', []), ('Lidmaatschap', ['Tarieven', 'Proefles', 'Inschrijven', 'Uitschrijven']), ('Contact', ['FAQ'])]
-    nieuw = [('Over Fresh', ['verhaal', 'team', 'locaties', 'nieuws', 'vacatures']), ('Lessen', ['9 stijlen', 'keuzehulp op leeftijd']),
+    nieuw = [('Over Fresh', ['verhaal', 'team', 'locaties', 'nieuws', 'vacatures']), ('Lesaanbod', ['9 stijlen', 'keuzehulp op leeftijd']),
              ('Rooster', ['met gratis proefles']), ('Lidmaatschap', ['tarieven', 'inschrijven', 'uitschrijven']), ('Shows', ['agenda', 'kerstshow']),
              ('Workshops', ['kinderfeestjes', 'scholen', 'bruiloft']), ('Boekingen', ['Fresh op jouw event']),
              ('Vaste knop: Gratis proefles', []), ('Zoeken', ['pagina’s en alle veelgestelde vragen']),
