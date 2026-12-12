@@ -614,7 +614,7 @@ def bouw_tarieven():
 # beeld = bestand in img/ (zonder .webp), staand = kort label in het smalle paneel, cijfer = grote tekst onderaan
 # ('' = volgnummer, None = niets), href = eigen pagina (None = demomelding), focus = object-position van de foto.
 SHOWS = [
-    dict(id='kerstshow-2026', title='Kerstshow 2026: De Magische Kerstster', image='show-kids', verticalLabel='Dec 2026',
+    dict(id='kerstshow-2026', title='Kerstshow 2026: De Magische Kerstster', image='acc-kerst', focus='50% 47%', verticalLabel='Dec 2026',
          subtitle='12 en 13 december 2026', detailPrimary='Kerstshow / Munttheater Weert',
          detailSecondary='Een familieshow voor de feestdagen.', href='kerstshow.html'),
     dict(id='jungle', title='Fresh Eindshow 2026: Jungle', image='acc-jungle', verticalLabel='Juni 2026',
