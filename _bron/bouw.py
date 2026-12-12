@@ -648,11 +648,11 @@ def showaccordeon(shows):
         uit += ('<a class="acc-paneel" %s aria-expanded="false" aria-label="%s, %s">'
                 '<img src="img/%s.webp" alt="" loading="lazy"%s>'
                 '<span class="acc-staand" aria-hidden="true"><i>%s</i><b>%s</b></span>'
-                '<span class="acc-info"><b>%s</b><span class="acc-sub">%s</span><span class="acc-d1">%s</span><span class="acc-d2">%s</span></span>'
+                '<span class="acc-info"><b>%s</b></span>'
                 '%s</a>') % (
             doel, e(s['title']), e(s['subtitle']), s['image'],
             ' style="object-position:%s"' % s['focus'] if s.get('focus') else '',
-            e(s['verticalLabel']), e(s['verticalLabel']), e(s['title']), e(s['subtitle']), e(s['detailPrimary']), e(s['detailSecondary']),
+            e(s['verticalLabel']), e(s['verticalLabel']), e(s['title']),
             '<span class="acc-cijfer" aria-hidden="true">%s</span>' % e(cijfer) if cijfer else '')
     return '<div class="acc" style="--n:%d">%s</div>' % (len(shows), uit)
 
