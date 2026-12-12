@@ -477,6 +477,26 @@ li.is-open > .uitklap{opacity:1;visibility:visible;transform:none;transition-del
   .acc-info{top:76px;left:20px;right:20px;width:auto}
 }
 @media (prefers-reduced-motion:reduce){.acc-paneel,.acc-staand,.acc-info{transition:none!important}}
+.galerij{columns:3;column-gap:14px}
+.galerij-foto{display:block;width:100%;margin:0 0 14px;padding:0;border:0;background:#111;cursor:zoom-in;break-inside:avoid;overflow:hidden}
+.galerij-foto img{display:block;width:100%;height:auto;transition:transform .6s ease}
+.galerij-foto:hover img{transform:scale(1.04)}
+.galerij-foto:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.showburen{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.showbuur{display:block;padding:20px 22px;border:2px solid #000;text-decoration:none;color:#000;transition:background-color .2s ease,color .2s ease}
+.showbuur:last-child{text-align:right}
+.showbuur span{display:block;font-family:var(--kop);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--bd)}
+.showbuur b{display:block;font-family:var(--kop);font-weight:700;font-size:clamp(20px,2.2vw,30px);text-transform:uppercase;line-height:1.05;margin-top:4px}
+.showbuur:hover{background:#000;color:#fff}.showbuur:hover span{color:var(--bl)}
+.kijker{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.94);display:flex;align-items:center;justify-content:center;padding:56px 64px}
+.kijker[hidden]{display:none}
+.kijker img{max-width:100%;max-height:100%;object-fit:contain}
+.kijker button{position:absolute;width:48px;height:48px;background:#000;border:2px solid #fff;color:#fff;font-family:var(--kop);font-size:22px;line-height:1;cursor:pointer}
+.kijker button:hover{background:var(--b);border-color:var(--b)}
+.kijker-sluit{top:14px;right:14px}.kijker-vorige{left:10px;top:calc(50% - 24px)}.kijker-volgende{right:10px;top:calc(50% - 24px)}
+.kijker-teller{position:absolute;left:0;right:0;bottom:16px;text-align:center;color:#fff;font-family:var(--kop);font-size:14px;letter-spacing:.14em}
+@media (max-width:980px){.galerij{columns:2}}
+@media (max-width:767px){.galerij{column-gap:8px}.galerij-foto{margin-bottom:8px}.showburen{grid-template-columns:1fr}.showbuur:last-child{text-align:left}.kijker{padding:60px 8px}.kijker-vorige,.kijker-volgende{top:auto;bottom:10px}}
 .mozaiek{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(90px,10vw,150px);gap:14px}
 .mozaiek figure{overflow:hidden;background:#111}
 .mozaiek img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}

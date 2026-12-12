@@ -638,13 +638,88 @@ SHOWS = [
 ]
 
 
+# Inhoud van de showpagina's (show-<id>.html), overgenomen van de huidige site. De foto's staan in
+# _bron/showfotos.json (img/show-<id>-NN.webp). tekst = alinea's, links = knoppen naar alle beelden, yt = YouTube-id.
+DRIVE = 'https://drive.google.com/drive/folders/%s?usp=sharing'
+SHOWINFO = {
+    'jungle': dict(soort='Eindshow', tekst=[
+        'Wat een spektakel was het dit jaar! In maar liefst 5 uitverkochte voorstellingen namen onze dansers je mee op een waanzinnig avontuur. Het verhaal? Een kantoormedewerker die de dagelijkse deadlines niet meer aankan, besluit te vluchten op vakantie… maar crasht midden in de jungle! Daar ontmoet ze Tarzan en ontdekken ze samen de geheimen van het wildparadijs. Aan het einde staat ze voor de ultieme keuze: blijft ze in de jungle bij haar grote liefde, of keert ze terug naar de realiteit?',
+        'Herbeleef de magie, de energie en het danstalent!'],
+        links=[("Bekijk video's", 'https://sjorsgofers.github.io/mediapool/#/show/jungle-eindshow-2026'), ("Bekijk foto's", DRIVE % '1ben6PEmPqUMzAuveTXvWF9JnWU1hFX-B')],
+        noot='De beelden van Show 2, 3, 4 en 5 volgen binnenkort!'),
+    'freedom': dict(soort='Masterclass', tekst=[
+        'De beste dansers van Dansschool Fresh hebben alles gegeven om van FREEDOM een show te maken vol liefde, kracht en emotie. Een voorstelling die raakte, verraste en verbond — met momenten van pure energie, maar ook met ruimte voor gevoel. Een lach en een traan.'],
+        links=[('Bekijk ze hier!', 'https://sjorsgofers.github.io/mediapool/')], yt='2vaY_YF-nUE'),
+    'high-school': dict(soort='Eindshow', tekst=[
+        'Onze jaarlijkse eindshow stond dit keer helemaal in het teken van Fresh High School! Vier shows lang knalde de energie van het podium. Van football tot zomerse bijbaantjes en van cheerleaders tot het ultieme schoolfeest – alles kwam voorbij. Wat een feest!'],
+        links=[('Bekijk ze hier!', DRIVE % '1JxTLBF39IRV5o8I9PKqUZmjOXCoVwxbN')]),
+    'masterclass': dict(soort='Masterclass', tekst=[
+        'Dansschool Fresh heeft onwijs veel talent in huis, niet alleen de leerlingen maar ook de docenten hebben bijzonder veel danservaring. Dit talent verdiende een bijzonder podium. Op zondag 17 november 2024 gaven de leerlingen en docenten van Dansschool Fresh daarom één voorstelling, Masterclass. Het was een voorstelling waar de liefde voor dans voorop stond en voelbaar was, dans van het aller hoogste niveau.'],
+        links=[('Bekijk ze hier!', DRIVE % '19Pe8kVcqVrbO0P3pkBjVfzGlkY4sXrku')]),
+    'fresh-fest': dict(soort='Eindshow', tekst=[
+        'De jaarlijkse eindshow, met dit keer het thema: Fresh Fest. De docenten en leerlingen van Dansschool Fresh namen je mee in een waar festival-weekend. Van haasten naar het festival tot de tofste headliners, ze dansten je er zo doorheen!'],
+        links=[('Bekijk ze hier!', DRIVE % '1TGfbn57EfcwwxqsS0TGI_6hZu-JFyjsy')]),
+    'circus': dict(soort='Eindshow', tekst=[],
+        links=[('Bekijk ze hier!', DRIVE % '1E4odfhsok6OtVwbx9l3FcN-rLepUIWlU')]),
+}
+
+
+def show_href(s):
+    if s.get('href'): return s['href']
+    return 'show-%s.html' % s['id'] if s['id'] in SHOWINFO else None
+
+
+def bouw_showpaginas():
+    fotos = json.load(open(os.path.join(HIER, 'showfotos.json'), encoding='utf-8'))
+    for nr, s in enumerate(SHOWS):
+        info = SHOWINFO.get(s['id'])
+        if not info: continue
+        knoppen = ''.join('<a class="knop%s" href="%s" target="_blank" rel="noopener">%s <span class="pijl">→</span></a>' % (' is-lijn' if i else '', e(u), e(t))
+                          for i, (t, u) in enumerate(info['links']))
+        beelden = '''<div class="kaart is-schaduw toon v1"><h2 class="kop kop-s">Benieuwd naar alle showbeelden?</h2>%s<div class="knoppen">%s</div></div>''' % (
+            '<p>%s</p>' % e(info['noot']) if info.get('noot') else '', knoppen)
+        if info['tekst']:
+            deel = '''<section class="vlak"><div class="binnen twee is-boven breedsmal">
+  <div class="blok toon"><span class="label">%s</span><h2 class="kop kop-m">Terugblik</h2><div class="tekst lead">%s</div></div>
+  <aside>%s</aside>
+</div></section>''' % (e(info['soort']), ''.join('<p>%s</p>' % e(a) for a in info['tekst']), beelden)
+        else:
+            deel = '<section class="vlak is-krap"><div class="binnen" style="max-width:720px">%s</div></section>' % beelden
+        video = ''
+        if info.get('yt'):
+            video = '''
+<section class="vlak is-krap donker korrel"><div class="binnen">
+  <div class="sectiekop"><div><span class="label">Video</span><h2 class="kop kop-m">De show in beeld</h2></div></div>
+  <button class="yt kader toon" data-yt="%s" aria-label="Speel de video van %s af"><img src="img/yt-%s.webp" alt="" loading="lazy"><span class="yt-speel"><i></i>Speel video</span></button>
+</div></section>''' % (info['yt'], e(s['title']), s['id'])
+        galerij = ''.join('<button class="galerij-foto" data-groot="img/%s.webp" aria-label="Foto %d van %s vergroten"><img src="img/%s.webp" alt="" width="%d" height="%d" loading="lazy"></button>' % (
+            f[0], i, e(s['title']), f[0], f[1], f[2]) for i, f in enumerate(fotos.get(s['id'], []), 1))
+        buren = ''
+        for richting, j in (('Nieuwere show', nr - 1), ('Oudere show', nr + 1)):
+            if 0 <= j < len(SHOWS) and show_href(SHOWS[j]):
+                buren += '<a class="showbuur" href="%s"><span>%s</span><b>%s</b></a>' % (show_href(SHOWS[j]), richting, e(SHOWS[j]['title']))
+            else:
+                buren += '<span></span>'
+        inhoud = paginakop([('Shows', 'shows.html'), s['title']], e(s['title']), e(s['subtitle']), beeld=s['image'], woord=e(s['bottomLabel'])) + deel + video + '''
+<section class="vlak papier"><div class="binnen">
+  <div class="sectiekop"><div><span class="label is-zwart">Foto's</span><h2 class="kop kop-m">Beelden van de show</h2></div></div>
+  <div class="galerij">%s</div>
+</div></section>
+<section class="vlak is-krap"><div class="binnen"><div class="showburen">%s</div>
+  <div class="knoppen" style="margin-top:28px"><a class="pijllink" href="shows.html">Alle shows →</a></div></div></section>
+%s''' % (galerij, buren, slot('Ook meedansen <span class="lijnkop">op het podium?</span>', 'Schrijf je in bij Dansschool Fresh en dans volgend jaar ook mee!',
+                                '<a class="knop" href="proefles.html">Gratis proefles <span class="pijl">→</span></a><a class="knop is-wit" href="inschrijven.html">Inschrijven</a>'))
+        pagina('show-%s.html' % s['id'], s['title'], inhoud, 'shows.html', '%s van Dansschool Fresh, %s: terugblik met beelden.' % (s['title'], s['subtitle']),
+               zoek=(s['title'], 'show terugblik foto beelden video ' + info['soort']))
+
+
 def showaccordeon(shows):
     """Horizontaal beeldoverzicht: een paneel per show, klapt open bij hover, focus of tik."""
     uit = ''
     for nr, s in enumerate(shows, 1):
         cijfer = s.get('bottomLabel', '')
         if cijfer == '': cijfer = '%02d' % nr
-        doel = 'href="%s"' % s['href'] if s.get('href') else 'href="#" data-demo="De terugblik op deze show bestaat op de huidige site en krijgt dezelfde nieuwe opmaak; hij zit niet in dit voorstel."'
+        doel = 'href="%s"' % show_href(s) if show_href(s) else 'href="#" data-demo="Deze show heeft nog geen eigen pagina in het voorstel."'
         uit += ('<a class="acc-paneel" %s aria-expanded="false" aria-label="%s, %s">'
                 '<img src="img/%s.webp" alt="" loading="lazy"%s>'
                 '<span class="acc-staand" aria-hidden="true"><i>%s</i><b>%s</b></span>'
@@ -1052,6 +1127,6 @@ def bouw_voorstel():
 if __name__ == '__main__':
     bouw_home(); bouw_lessen()
     for s in STIJLEN: bouw_stijl(s)
-    VANAF[0] = ''; bouw_rooster(); bouw_tarieven(); bouw_shows(); bouw_over(); bouw_boekons(); bouw_leden(); bouw_contact(); bouw_voorstel()
+    VANAF[0] = ''; bouw_rooster(); bouw_tarieven(); bouw_shows(); bouw_showpaginas(); bouw_over(); bouw_boekons(); bouw_leden(); bouw_contact(); bouw_voorstel()
     open(os.path.join(UIT, 'js', 'zoekindex.js'), 'w', encoding='utf-8', newline='\n').write('window.FRESH_ZOEK=' + json.dumps(ZOEK, ensure_ascii=False) + ';\n')
     print(len([f for f in os.listdir(UIT) if f.endswith('.html')]), 'pagina\'s,', len(ZOEK), 'zoekitems')

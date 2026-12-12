@@ -299,6 +299,35 @@
     if (d.fonts && d.fonts.ready) d.fonts.ready.then(pasNamen);
   });
 
+  /* ---------- Showpagina: foto's groot bekijken ---------- */
+  var fotos = $$('.galerij-foto');
+  if (fotos.length) {
+    var kijker = d.createElement('div'), nu = 0, terug = null;
+    kijker.className = 'kijker'; kijker.hidden = true; kijker.setAttribute('role', 'dialog'); kijker.setAttribute('aria-label', 'Foto vergroot');
+    kijker.innerHTML = '<img alt=""><button class="kijker-sluit" aria-label="Sluiten">×</button><button class="kijker-vorige" aria-label="Vorige foto">←</button><button class="kijker-volgende" aria-label="Volgende foto">→</button><span class="kijker-teller"></span>';
+    d.body.appendChild(kijker);
+    var toonFoto = function (i) {
+      nu = (i + fotos.length) % fotos.length;
+      $('img', kijker).src = fotos[nu].getAttribute('data-groot');
+      $('.kijker-teller', kijker).textContent = (nu + 1) + ' / ' + fotos.length;
+    };
+    var sluitKijker = function () { kijker.hidden = true; html.style.overflow = ''; if (terug) terug.focus(); };
+    fotos.forEach(function (f, i) {
+      f.addEventListener('click', function () { terug = f; toonFoto(i); kijker.hidden = false; html.style.overflow = 'hidden'; $('.kijker-sluit', kijker).focus(); });
+    });
+    kijker.addEventListener('click', function (ev) {
+      if (ev.target.closest('.kijker-vorige')) toonFoto(nu - 1);
+      else if (ev.target.closest('.kijker-volgende')) toonFoto(nu + 1);
+      else if (ev.target.tagName !== 'IMG') sluitKijker();
+    });
+    d.addEventListener('keydown', function (ev) {
+      if (kijker.hidden) return;
+      if (ev.key === 'Escape') sluitKijker();
+      else if (ev.key === 'ArrowLeft') toonFoto(nu - 1);
+      else if (ev.key === 'ArrowRight') toonFoto(nu + 1);
+    });
+  }
+
   /* ---------- YouTube: pas laden na een klik ---------- */
   $$('.yt[data-yt]').forEach(function (k) {
     k.addEventListener('click', function () {
