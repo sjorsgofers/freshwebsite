@@ -278,6 +278,25 @@
     acc.addEventListener('pointerleave', function (ev) { if (ev.pointerType === 'mouse' && !acc.contains(d.activeElement)) open(null); });
     acc.addEventListener('focusout', function (ev) { if (!aanraking && !acc.contains(ev.relatedTarget) && !acc.matches(':hover')) open(null); });
     if (window.matchMedia('(max-width:767px)').matches) open(panelen[0]);
+
+    /* Elke staande shownaam krijgt een eigen lettergrootte, zodat hij de hoogte van het paneel vult. */
+    function pasNamen() {
+      var smal = window.matchMedia('(max-width:767px)').matches;
+      var maxLetter = acc.clientWidth * 0.35 / Math.max(1, panelen.length - 1) * 0.8;
+      panelen.forEach(function (p) {
+        var naam = $('.acc-staand', p), jaar = $('.acc-cijfer', p);
+        if (!naam) return;
+        if (smal) { naam.style.fontSize = ''; return; }
+        naam.style.fontSize = '20px';
+        var vak = (naam.firstElementChild || naam).getBoundingClientRect(), lengte = vak.height || 1;
+        var ruimte = (jaar ? jaar.getBoundingClientRect().top : acc.getBoundingClientRect().bottom) - 22 - vak.top;
+        naam.style.fontSize = Math.max(14, Math.min(maxLetter, 20 * ruimte / lengte)).toFixed(1) + 'px';
+      });
+    }
+    pasNamen();
+    window.addEventListener('resize', pasNamen);
+    window.addEventListener('load', pasNamen);
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(pasNamen);
   });
 
   /* ---------- YouTube: pas laden na een klik ---------- */

@@ -442,9 +442,9 @@ li.is-open > .uitklap{opacity:1;visibility:visible;transform:none;transition-del
 .acc-paneel::after{content:"";position:absolute;inset:0;pointer-events:none;
   background:linear-gradient(to bottom,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 35%),linear-gradient(to top,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 30%)}
 .acc-staand,.acc-info,.acc-cijfer{position:absolute;z-index:1;pointer-events:none}
-.acc-staand{top:26px;left:50%;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);white-space:nowrap;
+.acc-staand{top:26px;left:50%;line-height:1;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);white-space:nowrap;
   font-family:var(--kop);font-weight:700;font-size:clamp(16px,2.5vh,25px);letter-spacing:.09em;text-transform:uppercase;transition:opacity .2s ease}
-.acc-staand i{font-style:normal}.acc-staand b{display:none}
+.acc-staand i{font-style:normal}.acc-staand i,.acc-staand b{transition:none!important}.acc-staand b{display:none}
 .acc-cijfer{bottom:18px;left:0;right:0;text-align:center;font-family:var(--kop);font-weight:700;font-size:clamp(22px,2.35vw,38px);line-height:1}
 .acc-info{top:30px;left:34px;width:min(760px,56vw);display:flex;flex-direction:column;gap:4px;opacity:0;transition:opacity .15s ease}
 .acc-info b{font-family:var(--kop);font-weight:700;font-size:clamp(38px,5.2vw,84px);line-height:.98;text-transform:uppercase;text-wrap:balance}
