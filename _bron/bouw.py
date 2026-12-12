@@ -611,28 +611,28 @@ def bouw_tarieven():
 
 # ================================================================== SHOWS
 # Shows voor het beeldoverzicht op shows.html. Een show toevoegen = een regel erbij (nieuwste bovenaan).
-# beeld = bestand in img/ (zonder .webp), staand = kort label in het smalle paneel, cijfer = grote tekst onderaan
+# image = bestand in img/ (zonder .webp), verticalLabel = shownaam staand in het smalle paneel, bottomLabel = jaartal onderaan
 # ('' = volgnummer, None = niets), href = eigen pagina (None = demomelding), focus = object-position van de foto.
 SHOWS = [
-    dict(id='kerstshow-2026', title='Kerstshow 2026: De Magische Kerstster', image='acc-kerst', focus='50% 47%', verticalLabel='Dec 2026',
+    dict(id='kerstshow-2026', title='Kerstshow 2026: De Magische Kerstster', image='acc-kerst', focus='50% 47%', verticalLabel='Kerstshow: De Magische Kerstster', bottomLabel='2026',
          subtitle='12 en 13 december 2026', detailPrimary='Kerstshow / Munttheater Weert',
          detailSecondary='Een familieshow voor de feestdagen.', href='kerstshow.html'),
-    dict(id='jungle', title='Fresh Eindshow 2026: Jungle', image='acc-jungle', verticalLabel='Juni 2026',
+    dict(id='jungle', title='Fresh Eindshow 2026: Jungle', image='acc-jungle', verticalLabel='Eindshow: Jungle', bottomLabel='2026',
          subtitle='19, 20 en 21 juni 2026', detailPrimary='Eindshow / Munttheater Weert',
          detailSecondary='De grote theatershow aan het einde van het seizoen.'),
-    dict(id='freedom', title='Fresh Masterclass: Freedom', image='acc-freedom', verticalLabel='April 2026',
+    dict(id='freedom', title='Fresh Masterclass: Freedom', image='acc-freedom', verticalLabel='Masterclass: Freedom', bottomLabel='2026',
          subtitle='4 april 2026', detailPrimary='Masterclass',
          detailSecondary='Een voorstelling waar de liefde voor dans voorop staat.'),
-    dict(id='high-school', title='Fresh High School', image='acc-highschool', verticalLabel='Juni 2025',
+    dict(id='high-school', title='Fresh High School', image='acc-highschool', verticalLabel='Fresh High School', bottomLabel='2025',
          subtitle='28 en 29 juni 2025', detailPrimary='Eindshow / Munttheater Weert',
          detailSecondary='De grote theatershow aan het einde van het seizoen.'),
-    dict(id='masterclass', title='Fresh Masterclass', image='acc-masterclass', verticalLabel='Nov 2024',
+    dict(id='masterclass', title='Fresh Masterclass', image='acc-masterclass', verticalLabel='Fresh Masterclass', bottomLabel='2024',
          subtitle='17 november 2024', detailPrimary='Masterclass',
          detailSecondary='Een voorstelling waar de liefde voor dans voorop staat.'),
-    dict(id='fresh-fest', title='Fresh Fest', image='acc-fest', verticalLabel='Juni 2024',
+    dict(id='fresh-fest', title='Fresh Fest', image='acc-fest', verticalLabel='Fresh Fest', bottomLabel='2024',
          subtitle='28 en 29 juni 2024', detailPrimary='Eindshow / Munttheater Weert',
          detailSecondary='De grote theatershow aan het einde van het seizoen.'),
-    dict(id='circus', title='Eindshow 2023: Circus', image='acc-circus', verticalLabel='Juli 2023',
+    dict(id='circus', title='Eindshow 2023: Circus', image='acc-circus', verticalLabel='Eindshow: Circus', bottomLabel='2023',
          subtitle='1 en 2 juli 2023', detailPrimary='Eindshow / Munttheater Weert',
          detailSecondary='De grote theatershow aan het einde van het seizoen.'),
 ]
@@ -652,7 +652,7 @@ def showaccordeon(shows):
                 '%s</a>') % (
             doel, e(s['title']), e(s['subtitle']), s['image'],
             ' style="object-position:%s"' % s['focus'] if s.get('focus') else '',
-            e(s['verticalLabel']), e(s['title']), e(s['title']), e(s['subtitle']), e(s['detailPrimary']), e(s['detailSecondary']),
+            e(s['verticalLabel']), e(s['verticalLabel']), e(s['title']), e(s['subtitle']), e(s['detailPrimary']), e(s['detailSecondary']),
             '<span class="acc-cijfer" aria-hidden="true">%s</span>' % e(cijfer) if cijfer else '')
     return '<div class="acc" style="--n:%d">%s</div>' % (len(shows), uit)
 
