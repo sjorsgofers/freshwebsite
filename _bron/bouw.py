@@ -610,18 +610,56 @@ def bouw_tarieven():
 
 
 # ================================================================== SHOWS
+# Shows voor het beeldoverzicht op shows.html. Een show toevoegen = een regel erbij (nieuwste bovenaan).
+# beeld = bestand in img/ (zonder .webp), staand = kort label in het smalle paneel, cijfer = grote tekst onderaan
+# ('' = volgnummer, None = niets), href = eigen pagina (None = demomelding), focus = object-position van de foto.
+SHOWS = [
+    dict(id='kerstshow-2026', title='Kerstshow 2026: De Magische Kerstster', image='show-kids', verticalLabel='Dec 2026',
+         subtitle='12 en 13 december 2026', detailPrimary='Kerstshow / Munttheater Weert',
+         detailSecondary='Een familieshow voor de feestdagen.', href='kerstshow.html'),
+    dict(id='jungle', title='Fresh Eindshow 2026: Jungle', image='acc-jungle', verticalLabel='Juni 2026',
+         subtitle='19, 20 en 21 juni 2026', detailPrimary='Eindshow / Munttheater Weert',
+         detailSecondary='De grote theatershow aan het einde van het seizoen.'),
+    dict(id='freedom', title='Fresh Masterclass: Freedom', image='acc-freedom', verticalLabel='April 2026',
+         subtitle='4 april 2026', detailPrimary='Masterclass',
+         detailSecondary='Een voorstelling waar de liefde voor dans voorop staat.'),
+    dict(id='high-school', title='Fresh High School', image='acc-highschool', verticalLabel='Juni 2025',
+         subtitle='28 en 29 juni 2025', detailPrimary='Eindshow / Munttheater Weert',
+         detailSecondary='De grote theatershow aan het einde van het seizoen.'),
+    dict(id='masterclass', title='Fresh Masterclass', image='acc-masterclass', verticalLabel='Nov 2024',
+         subtitle='17 november 2024', detailPrimary='Masterclass',
+         detailSecondary='Een voorstelling waar de liefde voor dans voorop staat.'),
+    dict(id='fresh-fest', title='Fresh Fest', image='acc-fest', verticalLabel='Juni 2024',
+         subtitle='28 en 29 juni 2024', detailPrimary='Eindshow / Munttheater Weert',
+         detailSecondary='De grote theatershow aan het einde van het seizoen.'),
+    dict(id='circus', title='Eindshow 2023: Circus', image='acc-circus', verticalLabel='Juli 2023',
+         subtitle='1 en 2 juli 2023', detailPrimary='Eindshow / Munttheater Weert',
+         detailSecondary='De grote theatershow aan het einde van het seizoen.'),
+]
+
+
+def showaccordeon(shows):
+    """Horizontaal beeldoverzicht: een paneel per show, klapt open bij hover, focus of tik."""
+    uit = ''
+    for nr, s in enumerate(shows, 1):
+        cijfer = s.get('bottomLabel', '')
+        if cijfer == '': cijfer = '%02d' % nr
+        doel = 'href="%s"' % s['href'] if s.get('href') else 'href="#" data-demo="De terugblik op deze show bestaat op de huidige site en krijgt dezelfde nieuwe opmaak; hij zit niet in dit voorstel."'
+        uit += ('<a class="acc-paneel" %s aria-expanded="false" aria-label="%s, %s">'
+                '<img src="img/%s.webp" alt="" loading="lazy"%s>'
+                '<span class="acc-staand" aria-hidden="true"><i>%s</i><b>%s</b></span>'
+                '<span class="acc-info"><b>%s</b><span class="acc-sub">%s</span><span class="acc-d1">%s</span><span class="acc-d2">%s</span></span>'
+                '%s</a>') % (
+            doel, e(s['title']), e(s['subtitle']), s['image'],
+            ' style="object-position:%s"' % s['focus'] if s.get('focus') else '',
+            e(s['verticalLabel']), e(s['title']), e(s['title']), e(s['subtitle']), e(s['detailPrimary']), e(s['detailSecondary']),
+            '<span class="acc-cijfer" aria-hidden="true">%s</span>' % e(cijfer) if cijfer else '')
+    return '<div class="acc" style="--n:%d">%s</div>' % (len(shows), uit)
+
+
 def bouw_shows():
     s = lees('shows')
-    rij = [('Kerstshow 2026: De Magische Kerstster', '12 en 13 december 2026', 'kerstshow.html'),
-           ('Fresh Eindshow 2026: Jungle', '19, 20 en 21 juni 2026', None), ('Fresh Masterclass: Freedom', '4 april 2026', None),
-           ('Fresh High School', '28 en 29 juni 2025', None), ('Fresh Masterclass', '17 november 2024', None),
-           ('Fresh Fest', '28 en 29 juni 2024', None), ('Eindshow 2023: Circus', '1 en 2 juli 2023', None)]
-    lijst_html = ''
-    for titel, datum, url in rij:
-        if url:
-            lijst_html += '<li><a href="%s"><time>%s</time><b>%s</b><i>Alles over de show →</i></a></li>' % (url, e(datum), e(titel))
-        else:
-            lijst_html += '<li><a href="#" data-demo="De terugblik op deze show bestaat op de huidige site en krijgt dezelfde nieuwe opmaak; hij zit niet in dit voorstel."><time>%s</time><b>%s</b><i>Terugblik →</i></a></li>' % (e(datum), e(titel))
+    lijst_html = showaccordeon(SHOWS)
     soorten = ''
     for naam, klasse in (('Eindshow', ''), ('Kerstshow', ' v1'), ('masterclass', ' v2')):
         sec = vind(s, '^' + naam + '$')
@@ -632,8 +670,9 @@ def bouw_shows():
                        beeld='shows-kop', woord='Shows') + '''
 <section class="vlak donker korrel"><div class="binnen">
   <div class="sectiekop"><div><span class="label">Show informatie</span><h2 class="kop kop-m">Agenda en terugblik</h2></div></div>
-  <ul class="showlijst">%s</ul>
-</div></section>
+</div>
+%s
+</section>
 
 <section class="vlak papier"><div class="binnen">
   <div class="sectiekop"><div><span class="label is-zwart">Drie keer per jaar</span><h2 class="kop kop-m">Onze voorstellingen</h2></div></div>

@@ -260,6 +260,26 @@
     }
   }
 
+  /* ---------- Shows: beeldoverzicht dat openklapt ---------- */
+  $$('.acc').forEach(function (acc) {
+    var panelen = $$('.acc-paneel', acc), aanraking = false;
+    function open(p) {
+      panelen.forEach(function (x) { var aan = x === p; x.classList.toggle('is-open', aan); x.setAttribute('aria-expanded', aan ? 'true' : 'false'); });
+    }
+    acc.addEventListener('pointerdown', function (ev) { aanraking = ev.pointerType !== 'mouse'; }, true);
+    panelen.forEach(function (p) {
+      p.addEventListener('pointerenter', function (ev) { if (ev.pointerType === 'mouse') open(p); });
+      p.addEventListener('focus', function () { if (!aanraking) open(p); });
+      /* Aanraakscherm: de eerste tik klapt open, de tweede opent de show. */
+      p.addEventListener('click', function (ev) {
+        if (aanraking && !p.classList.contains('is-open')) { ev.preventDefault(); ev.stopPropagation(); open(p); }
+      });
+    });
+    acc.addEventListener('pointerleave', function (ev) { if (ev.pointerType === 'mouse' && !acc.contains(d.activeElement)) open(null); });
+    acc.addEventListener('focusout', function (ev) { if (!aanraking && !acc.contains(ev.relatedTarget) && !acc.matches(':hover')) open(null); });
+    if (window.matchMedia('(max-width:767px)').matches) open(panelen[0]);
+  });
+
   /* ---------- YouTube: pas laden na een klik ---------- */
   $$('.yt[data-yt]').forEach(function (k) {
     k.addEventListener('click', function () {
