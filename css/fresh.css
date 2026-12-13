@@ -677,3 +677,11 @@ li.is-open > .uitklap{opacity:1;visibility:visible;transform:none;transition-del
   .js .toon{opacity:1;transform:none;transition:none}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
+
+/* Kerstshow terugkijken */
+.terugkijk{scroll-margin-top:96px}
+.terugkijk + .terugkijk{margin-top:clamp(56px,7vw,96px)}
+.terugkijk-kop{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;max-width:1040px;margin:0 auto 20px}
+.terugkijk-kop .kop{margin:6px 0 0}
+.terugkijk .yt{max-width:1040px}
+.terugkijk-leeg{max-width:1040px;margin:0 auto;aspect-ratio:16/9;background:var(--z);color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font-family:var(--kop);font-weight:600;font-size:clamp(18px,2.2vw,28px);letter-spacing:.06em;text-transform:uppercase}

@@ -1,0 +1,20 @@
+{
+ "live": true,
+ "shows": [
+  {
+   "naam": "Show 1",
+   "wanneer": "Zaterdag 12 december, 12:00 uur",
+   "yt": "b3z5tiXEJ24"
+  },
+  {
+   "naam": "Show 2",
+   "wanneer": "Zondag 13 december, 12:00 uur",
+   "yt": ""
+  },
+  {
+   "naam": "Show 3",
+   "wanneer": "Zondag 13 december, 16:00 uur",
+   "yt": "z3I8LSDyL9Y"
+  }
+ ]
+}

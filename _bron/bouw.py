@@ -795,8 +795,41 @@ def bouw_shows():
     <div class="knoppen"><a class="knop" href="mailto:hilde@dansschoolfresh.com">Meld je aan bij Hilde <span class="pijl">→</span></a></div></div>
   <figure class="kader kantel-r" style="aspect-ratio:4/3"><img src="img/show-vloer.webp" alt="" loading="lazy"></figure>
 </div></section>''' % (alineas(rest[1:]), lijst(tijden), e(' '.join(kaart['r'][:1])), alineas(plan['r'][:2]), alineas([r for r in vrij['r'] if len(r) > 40][:3]))
-    pagina('kerstshow.html', 'Kerstshow 2026', inhoud, 'shows.html', 'Alles over de kerstshow De Magische Kerstster op 12 en 13 december 2026.',
-           zoek=('Kerstshow 2026: De Magische Kerstster', 'kerst kerstshow planning kleedkamer tickets kaarten vrijwilligers backstage'))
+    oud_inhoud = inhoud
+    # Terugkijkpagina: staat klaar in _bron/kerstvideos.json; vervangt kerstshow.html pas als daar "live": true staat.
+    kv_pad = os.path.join(HIER, 'kerstvideos.json')
+    kv = json.load(open(kv_pad, encoding='utf-8')) if os.path.exists(kv_pad) else None
+    nieuw = None
+    if kv:
+        delen = []
+        for i, s in enumerate(kv['shows'], 1):
+            if s.get('yt'):
+                speler = ('<button class="yt kader toon" data-yt="%s" aria-label="Speel de video van %s af"><img src="img/yt-kerst-%d.webp" alt="" loading="lazy">'
+                          '<span class="yt-speel"><i></i>Speel video</span></button>' % (s['yt'], e(s['naam']), i))
+                extra = '<a class="tekstlink" href="https://youtu.be/%s" target="_blank" rel="noopener">Open op YouTube →</a>' % s['yt']
+            else:
+                speler = '<div class="terugkijk-leeg kader toon">De video van deze show volgt</div>'
+                extra = ''
+            delen.append('''<div class="terugkijk" id="show-%d">
+  <div class="terugkijk-kop"><div><span class="label is-zwart">%s</span><h2 class="kop kop-m">%s</h2></div>%s</div>
+  %s
+</div>''' % (i, e(s['wanneer']), e(s['naam']), extra, speler))
+        knoppen = ''.join('<a class="knop%s" href="#show-%d">%s</a>' % ('' if i == 1 else ' is-lijn', i, e(s['naam'])) for i, s in enumerate(kv['shows'], 1))
+        nieuw = paginakop([('Shows', 'shows.html'), 'Kerstshow 2026'], 'Kerstshow 2026: <span class="lijnkop">De Magische Kerstster</span>',
+                          'Op 12 en 13 december 2026 stonden we drie keer in het Munttheater. Kijk hier jouw show terug.',
+                          knoppen=knoppen, beeld='acc-kerst', woord='Kerst') + '''
+<section class="vlak papier"><div class="binnen">
+%s
+</div></section>''' % '\n'.join(delen) + slot('Dans mee in de volgende show', 'Ontdek jouw favoriete les en wie weet sta jij volgend jaar ook op het podium.',
+                                                '<a class="knop" href="proefles.html">Gratis proefles <span class="pijl">→</span></a><a class="knop is-wit" href="shows.html">Alle shows</a>')
+    if nieuw and kv.get('live'):
+        pagina('kerstshow.html', 'Kerstshow 2026', nieuw, 'shows.html', 'Kijk de kerstshow De Magische Kerstster van 12 en 13 december 2026 terug.',
+               zoek=('Kerstshow 2026: De Magische Kerstster', 'kerst kerstshow terugkijken video show film'))
+    else:
+        pagina('kerstshow.html', 'Kerstshow 2026', oud_inhoud, 'shows.html', 'Alles over de kerstshow De Magische Kerstster op 12 en 13 december 2026.',
+               zoek=('Kerstshow 2026: De Magische Kerstster', 'kerst kerstshow planning kleedkamer tickets kaarten vrijwilligers backstage'))
+        if nieuw:
+            pagina('kerstshow-concept.html', 'Kerstshow 2026', nieuw, 'shows.html', 'Concept terugkijkpagina.', zoek=False)
 
 
 # ================================================================== OVER + NIEUWS
