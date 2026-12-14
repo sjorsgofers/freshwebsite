@@ -329,15 +329,39 @@
   }
 
   /* ---------- YouTube: pas laden na een klik ---------- */
-  $$('.yt[data-yt]').forEach(function (k) {
+  $$('.yt[data-yt], .yt[data-drive]').forEach(function (k) {
     k.addEventListener('click', function () {
       if (k.classList.contains('speelt')) return;
       var f = d.createElement('iframe');
-      f.src = 'https://www.youtube-nocookie.com/embed/' + k.getAttribute('data-yt') + '?autoplay=1&rel=0&playsinline=1';
+      f.src = k.getAttribute('data-drive') ? 'https://drive.google.com/file/d/' + k.getAttribute('data-drive') + '/preview'
+        : 'https://www.youtube-nocookie.com/embed/' + k.getAttribute('data-yt') + '?autoplay=1&rel=0&playsinline=1';
       f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = k.getAttribute('aria-label') || 'Video';
       k.classList.add('speelt'); k.appendChild(f);
     });
   });
+
+  /* ---------- Catalogus met losse dansen: een speler boven het raster ---------- */
+  var dansspeler = $('.dansspeler');
+  if (dansspeler) {
+    var dansbeeld = $('.dansspeler-beeld', dansspeler);
+    $$('.dans[data-yt]').forEach(function (k) {
+      k.addEventListener('click', function () {
+        var id = k.getAttribute('data-yt'), dl = k.getAttribute('data-download');
+        $$('.dans.is-actief').forEach(function (a) { a.classList.remove('is-actief'); });
+        k.classList.add('is-actief');
+        $('[data-danstitel]', dansspeler).textContent = k.getAttribute('data-titel');
+        $('[data-dansyt]', dansspeler).href = 'https://youtu.be/' + id;
+        var l = $('[data-dansdl]', dansspeler);
+        if (dl) { l.href = dl; l.hidden = false; } else { l.hidden = true; }
+        var f = d.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = k.getAttribute('data-titel');
+        dansbeeld.innerHTML = ''; dansbeeld.appendChild(f);
+        dansspeler.hidden = false;
+        dansspeler.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      });
+    });
+  }
 
   /* ---------- Veelgestelde vragen: direct naar de vraag uit de zoekresultaten ---------- */
   if (location.hash && location.hash.indexOf('#vraag-') === 0) {

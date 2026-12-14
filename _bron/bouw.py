@@ -645,11 +645,10 @@ SHOWINFO = {
     'jungle': dict(soort='Eindshow', tekst=[
         'Wat een spektakel was het dit jaar! In maar liefst 5 uitverkochte voorstellingen namen onze dansers je mee op een waanzinnig avontuur. Het verhaal? Een kantoormedewerker die de dagelijkse deadlines niet meer aankan, besluit te vluchten op vakantie… maar crasht midden in de jungle! Daar ontmoet ze Tarzan en ontdekken ze samen de geheimen van het wildparadijs. Aan het einde staat ze voor de ultieme keuze: blijft ze in de jungle bij haar grote liefde, of keert ze terug naar de realiteit?',
         'Herbeleef de magie, de energie en het danstalent!'],
-        links=[("Bekijk video's", 'https://sjorsgofers.github.io/mediapool/#/show/jungle-eindshow-2026'), ("Bekijk foto's", DRIVE % '1ben6PEmPqUMzAuveTXvWF9JnWU1hFX-B')],
-        noot='De beelden van Show 2, 3, 4 en 5 volgen binnenkort!'),
+        links=[("Kijk de show terug", '#terugkijken'), ("Bekijk foto's", DRIVE % '1ben6PEmPqUMzAuveTXvWF9JnWU1hFX-B')]),
     'freedom': dict(soort='Masterclass', tekst=[
         'De beste dansers van Dansschool Fresh hebben alles gegeven om van FREEDOM een show te maken vol liefde, kracht en emotie. Een voorstelling die raakte, verraste en verbond — met momenten van pure energie, maar ook met ruimte voor gevoel. Een lach en een traan.'],
-        links=[('Bekijk ze hier!', 'https://sjorsgofers.github.io/mediapool/')], yt='2vaY_YF-nUE'),
+        links=[('Kijk de hele show', '#terugkijken'), ('Alle dansen los', '#dansen')]),
     'high-school': dict(soort='Eindshow', tekst=[
         'Onze jaarlijkse eindshow stond dit keer helemaal in het teken van Fresh High School! Vier shows lang knalde de energie van het podium. Van football tot zomerse bijbaantjes en van cheerleaders tot het ultieme schoolfeest – alles kwam voorbij. Wat een feest!'],
         links=[('Bekijk ze hier!', DRIVE % '1JxTLBF39IRV5o8I9PKqUZmjOXCoVwxbN')]),
@@ -669,12 +668,53 @@ def show_href(s):
     return 'show-%s.html' % s['id'] if s['id'] in SHOWINFO else None
 
 
+def showvideo_deel(s, sv):
+    """Terugkijkdeel van een showpagina: voorstellingen met dag (Jungle) of hele show plus catalogus (Freedom)."""
+    if not sv: return ''
+    if sv.get('shows'):
+        delen = ''
+        for i, v in enumerate(sv['shows'], 1):
+            delen += """<div class="terugkijk" id="show-%d">
+  <div class="terugkijk-kop"><div><span class="label">%s</span><h3 class="kop kop-m">%s</h3></div><a class="tekstlink" href="https://drive.google.com/file/d/%s/view" target="_blank" rel="noopener">Open in Google Drive →</a></div>
+  <button class="yt kader toon" data-drive="%s" aria-label="Speel de video van %s af"><img src="img/drive-%s-%d.webp" alt="" loading="lazy"><span class="yt-speel"><i></i>Speel video</span></button>
+</div>""" % (i, e(v['wanneer']), e(v['naam']), v['drive'], v['drive'], e(v['naam']), s['id'], i)
+        keuze = ''.join('<a class="knop%s" href="#show-%d">%s</a>' % ('' if i == 1 else ' is-lijn', i, e(v['naam'])) for i, v in enumerate(sv['shows'], 1))
+        return """
+<section class="vlak donker korrel" id="terugkijken"><div class="binnen">
+  <div class="sectiekop"><div><span class="label">Video</span><h2 class="kop kop-l">Kijk de show <span class="lijnkop">terug</span></h2><p class="lead">Kies jouw voorstelling en kijk de hele show terug.</p></div></div>
+  <div class="knoppen terugkijk-keuze">%s</div>
+%s
+</div></section>""" % (keuze, delen)
+    kaarten = ''
+    for i, v in enumerate(sv['stukken'], 1):
+        kaarten += ('<button class="dans" data-yt="%s" data-titel="%s" data-download="%s" aria-label="Speel %s af">'
+                    '<span class="dans-beeld"><img src="img/yt-%s-%02d.webp" alt="" width="640" height="360" loading="lazy"><i></i></span>'
+                    '<span class="dans-tekst"><em>%02d</em><b>%s</b></span></button>') % (
+            v['yt'], e(v['titel']), e(v.get('download', '')), e(v['titel']), s['id'], i, i, e(v['titel']))
+    return """
+<section class="vlak is-krap donker korrel" id="terugkijken"><div class="binnen">
+  <div class="sectiekop"><div><span class="label">Video</span><h2 class="kop kop-l">Kijk de hele show <span class="lijnkop">terug</span></h2></div>
+    <a class="tekstlink" href="https://youtu.be/%s" target="_blank" rel="noopener">Open op YouTube →</a></div>
+  <button class="yt kader toon" data-yt="%s" aria-label="Speel de hele show %s af"><img src="img/yt-%s-heel.webp" alt="" loading="lazy"><span class="yt-speel"><i></i>Speel de hele show</span></button>
+</div></section>
+<section class="vlak" id="dansen"><div class="binnen">
+  <div class="sectiekop"><div><span class="label is-zwart">%d dansen</span><h2 class="kop kop-l">Alle dansen <span class="lijnkop">los bekijken</span></h2><p class="lead">Kies een dans; de video speelt hier direct af.</p></div></div>
+  <div class="dansspeler" hidden>
+    <div class="dansspeler-kop"><div><span class="label is-zwart">Nu in beeld</span><h3 class="kop kop-s" data-danstitel></h3></div>
+      <div class="dansspeler-links"><a class="tekstlink" data-dansyt href="#" target="_blank" rel="noopener">Open op YouTube →</a><a class="tekstlink" data-dansdl href="#" target="_blank" rel="noopener">Download →</a></div></div>
+    <div class="dansspeler-beeld kader"></div>
+  </div>
+  <div class="dansen">%s</div>
+</div></section>""" % (sv['heel'], sv['heel'], e(s['title']), s['id'], len(sv['stukken']), kaarten)
+
+
 def bouw_showpaginas():
     fotos = json.load(open(os.path.join(HIER, 'showfotos.json'), encoding='utf-8'))
+    showvideos = json.load(open(os.path.join(HIER, 'showvideos.json'), encoding='utf-8'))
     for nr, s in enumerate(SHOWS):
         info = SHOWINFO.get(s['id'])
         if not info: continue
-        knoppen = ''.join('<a class="knop%s" href="%s" target="_blank" rel="noopener">%s <span class="pijl">→</span></a>' % (' is-lijn' if i else '', e(u), e(t))
+        knoppen = ''.join('<a class="knop%s" href="%s"%s>%s <span class="pijl">→</span></a>' % (' is-lijn' if i else '', e(u), '' if u.startswith('#') else ' target="_blank" rel="noopener"', e(t))
                           for i, (t, u) in enumerate(info['links']))
         beelden = '''<div class="kaart is-schaduw toon v1"><h2 class="kop kop-s">Benieuwd naar alle showbeelden?</h2>%s<div class="knoppen">%s</div></div>''' % (
             '<p>%s</p>' % e(info['noot']) if info.get('noot') else '', knoppen)
@@ -685,8 +725,8 @@ def bouw_showpaginas():
 </div></section>''' % (e(info['soort']), ''.join('<p>%s</p>' % e(a) for a in info['tekst']), beelden)
         else:
             deel = '<section class="vlak is-krap"><div class="binnen" style="max-width:720px">%s</div></section>' % beelden
-        video = ''
-        if info.get('yt'):
+        video = showvideo_deel(s, showvideos.get(s['id']))
+        if info.get('yt') and not video:
             video = '''
 <section class="vlak is-krap donker korrel"><div class="binnen">
   <div class="sectiekop"><div><span class="label">Video</span><h2 class="kop kop-m">De show in beeld</h2></div></div>
